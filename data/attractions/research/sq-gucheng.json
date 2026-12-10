@@ -1,0 +1,44 @@
+{
+ "id": "sq-gucheng",
+ "name": "商丘古城",
+ "en": "Shangqiu Ancient City",
+ "city": "商丘市",
+ "county": "睢阳区",
+ "manifest": [
+  34.385,
+  115.615
+ ],
+ "entity": {
+  "qid": "Q140629224",
+  "label": "商丘古城",
+  "itemLabel": "商丘古城",
+  "lat": 34.387778,
+  "lon": 115.612778,
+  "cat": "",
+  "img": "20220726 Historic City of Shangqiu 01.jpg",
+  "zh": "商丘古城",
+  "en": ""
+ },
+ "entityDistKm": 0.37,
+ "wiki": {
+  "title": "商丘古城",
+  "intro": "商丘古城，又称归德府城，位于中国河南省商丘市睢阳区，是以明清时期归德府为核心的历史城区，现四面环水，与外郭，护城池形成外圆内方的布局。\n现存古城与其周边的宋国故城、汉唐睢阳城、宋代应天府城及元代归德旧城等遗址存在空间上的叠压或相邻关系，形成城摞城现象。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/a/a5/20220726_Historic_City_of_Shangqiu_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "商丘古城",
+   "lat": 34.3843416,
+   "lon": 115.6133784,
+   "type": "boundary/administrative",
+   "name": "古城街道, 睢阳区, 商丘市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/10057284"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q140629224",
+ "coordSources": [
+  "wikidata:Q140629224 (34.38778,115.61278)"
+ ]
+}

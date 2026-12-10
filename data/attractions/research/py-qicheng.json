@@ -1,0 +1,68 @@
+{
+ "id": "py-qicheng",
+ "name": "戚城遗址",
+ "en": "Qicheng Site",
+ "city": "濮阳市",
+ "county": "华龙区",
+ "manifest": [
+  35.712,
+  115.022
+ ],
+ "entity": {
+  "qid": "Q133277548",
+  "label": "戚城遗址",
+  "itemLabel": "戚城遗址",
+  "lat": 35.75221,
+  "lon": 115.03028,
+  "cat": "",
+  "img": "戚城 石碑.jpg",
+  "zh": "戚城遗址",
+  "en": ""
+ },
+ "entityDistKm": 4.53,
+ "wiki": {
+  "title": "戚城遗址",
+  "intro": "戚城遗址位于河南省濮阳市华龙区戚城村，地处京开大道西侧，北临古城路。\n1961年，列入第一批河南省文物保护单位。1996年，列入第四批全国重点文物保护单位。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/6/68/%E6%88%9A%E5%9F%8E_%E7%9F%B3%E7%A2%91.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "戚城遗址",
+   "lat": 35.7528544,
+   "lon": 115.0278121,
+   "type": "historic/memorial",
+   "name": "戚城遗址, 古城路, 盟城小区古城里, 胜利路街道, 华龙区, 濮阳市, 河南省, 457000, 中国",
+   "url": "https://www.openstreetmap.org/node/9546509565"
+  },
+  {
+   "q": "戚城遗址",
+   "lat": 35.7522486,
+   "lon": 115.02626,
+   "type": "leisure/park",
+   "name": "戚城文物景区, 134号, 京开大道, 木材公司家属院, 胜利路街道, 华龙区, 濮阳市, 河南省, 457000, 中国",
+   "url": "https://www.openstreetmap.org/relation/13499815"
+  },
+  {
+   "q": "Qicheng Site China",
+   "lat": 35.7522486,
+   "lon": 115.02626,
+   "type": "leisure/park",
+   "name": "戚城文物景区, 134号, 京开大道, 木材公司家属院, 胜利路街道, 华龙区, 濮阳市, 河南省, 457000, 中国",
+   "url": "https://www.openstreetmap.org/relation/13499815"
+  },
+  {
+   "q": "Qicheng Site China",
+   "lat": 35.7528544,
+   "lon": 115.0278121,
+   "type": "historic/memorial",
+   "name": "戚城遗址, 古城路, 盟城小区古城里, 胜利路街道, 华龙区, 濮阳市, 河南省, 457000, 中国",
+   "url": "https://www.openstreetmap.org/node/9546509565"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q133277548",
+ "coordSources": [
+  "wikidata:Q133277548 (35.75221,115.03028)"
+ ]
+}

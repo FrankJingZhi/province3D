@@ -1,0 +1,98 @@
+[
+ {
+  "file": "data/photos/hb-yunmengshan_1.jpg",
+  "caption": "中华古军校——云梦山",
+  "author": "山海风",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E5%8F%A4%E5%86%9B%E6%A0%A1%E2%80%94%E2%80%94%E4%BA%91%E6%A2%A6%E5%B1%B1_-_panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "title": "中华古军校——云梦山 - panoramio.jpg",
+  "date": "Taken on 22 ",
+  "width": 1040,
+  "height": 780,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Yunmeng Mountain, Henan (depth 0)",
+   "geoKm": 9.85,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Yunmeng"
+   ],
+   "scenic": true,
+   "camera": "SONY DSC-H9",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0538,
+    "flat": 0.0,
+    "entropy": 2.99,
+    "bright": 119.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/hb-yunmengshan_2.jpg",
+  "caption": "云梦山山门",
+  "author": "山海风",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E6%A2%A6%E5%B1%B1%E5%B1%B1%E9%97%A8_-_panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "title": "云梦山山门 - panoramio.jpg",
+  "date": "Taken on 22 ",
+  "width": 760,
+  "height": 570,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Yunmeng Mountain, Henan (depth 0)",
+   "geoKm": 7.35,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Yunmeng"
+   ],
+   "scenic": true,
+   "camera": "SONY DSC-H9",
+   "ownLoc": true,
+   "photoLikeness": 0.76,
+   "metrics": {
+    "edge": 0.0379,
+    "flat": 0.246,
+    "entropy": 3.23,
+    "bright": 128.5
+   }
+  }
+ },
+ {
+  "file": "data/photos/hb-yunmengshan_3.jpg",
+  "caption": "五里鬼谷",
+  "author": "山海风",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E9%87%8C%E9%AC%BC%E8%B0%B7_-_panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "title": "五里鬼谷 - panoramio.jpg",
+  "date": "Taken on 22 ",
+  "width": 760,
+  "height": 570,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Yunmeng Mountain, Henan (depth 0)",
+   "geoKm": 9.85,
+   "nameInMeta": "category",
+   "keywords": [
+    "Yunmeng"
+   ],
+   "scenic": true,
+   "camera": "SONY DSC-H9",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0606,
+    "flat": 0.0,
+    "entropy": 3.05,
+    "bright": 129.7
+   }
+  }
+ }
+]

@@ -1,0 +1,60 @@
+{
+ "id": "ny-konglong",
+ "name": "西峡恐龙遗址园",
+ "en": "Xixia Dinosaur Park",
+ "city": "南阳市",
+ "county": "西峡县",
+ "manifest": [
+  33.376,
+  111.465
+ ],
+ "entity": {
+  "qid": "Q16868529",
+  "label": "西峡恐龙遗址园",
+  "itemLabel": "西峡恐龙遗址园",
+  "lat": 33.23311,
+  "lon": 111.68062,
+  "cat": "",
+  "img": "Xixia Dinosaur Park 16.jpg",
+  "zh": "西峡恐龙遗址园",
+  "en": ""
+ },
+ "entityDistKm": 25.57,
+ "wiki": {
+  "title": "西峡恐龙遗址园",
+  "intro": "西峡恐龙遗址园是一个大型以恐龙为主题的公园，位于中华人民共和国河南省南阳市西峡县丹水镇三里庙村，由地质广场、恐龙蛋化石博物馆、恐龙蛋遗址和仿真恐龙园四个部分组成。被授予国家5A级旅游景区。\n西峡恐龙遗址园属于白垩纪断陷盆地沉积，现最高层位已暴露的恐龙蛋化石达1000多枚。在下部底层至少还有16个产蛋层。其中西峡巨型长形蛋和戈壁棱柱形蛋，世界稀有罕见，是西峡恐龙蛋化石的标志。西峡出土了大量恐龙蛋化石，种类繁多、分布广泛、保存完好，堪称世界之最，被誉为继“秦始皇陵兵马俑”之后的世界第九大奇迹。",
+  "lat": null,
+  "lon": null,
+  "leadImage": ""
+ },
+ "osm": [
+  {
+   "q": "西峡恐龙遗址园",
+   "lat": 25.7987516,
+   "lon": 114.8868691,
+   "type": "landuse/residential",
+   "name": "中医院职工小区, 长岭下, 蟠龙镇, 赣州蓉江新区, 章贡区, 赣州市, 江西省, 中国",
+   "url": "https://www.openstreetmap.org/way/1552518153"
+  },
+  {
+   "q": "西峡恐龙遗址园",
+   "lat": 25.7914429,
+   "lon": 114.7548737,
+   "type": "building/school",
+   "name": "志远会议中心, 唐凤大道, 黄泥岗, 赣州新能源汽车科技城管理处, 赣州经济技术开发区, 唐江镇, 南康区, 赣州市, 江西省, 341411, 中国",
+   "url": "https://www.openstreetmap.org/way/1491861506"
+  },
+  {
+   "q": "Xixia Dinosaur Park China",
+   "lat": 33.232235,
+   "lon": 111.6806623,
+   "type": "leisure/park",
+   "name": "中国西峡恐龙遗迹园, 西峡县, 南阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1222536690"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q16868529",
+ "coordSources": [
+  "wikidata:Q16868529 (33.23311,111.68062)"
+ ]
+}

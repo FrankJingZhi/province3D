@@ -1,0 +1,53 @@
+{
+ "id": "ly-ertou",
+ "name": "二里头夏都遗址博物馆",
+ "en": "Erlitou Site Museum",
+ "city": "洛阳市",
+ "county": "偃师区",
+ "manifest": [
+  34.696,
+  112.689
+ ],
+ "entity": {
+  "qid": "Q85874740",
+  "label": "二里头夏都遗址博物馆",
+  "itemLabel": "二里头夏都遗址博物馆",
+  "lat": 34.6832,
+  "lon": 112.6887,
+  "cat": "Erlitou Site Museum of the Xia Capital",
+  "img": "20240815 Erlitou Xia Capital Site Museum 01.jpg",
+  "zh": "二里头夏都遗址博物馆",
+  "en": "Erlitou_Site_Museum_of_the_Xia_Capital"
+ },
+ "entityDistKm": 1.42,
+ "wiki": {
+  "title": "二里头夏都遗址博物馆",
+  "intro": "二里头夏都遗址博物馆是一座主要展示二里头遗址考古成果的博物馆，位于中华人民共和国河南省洛阳市偃师区翟镇四角楼村，北距二里头遗址保护区约300米，南临古城快速路。该博物馆由洛阳市政府与中国社会科学院考古研究所共建、共管。",
+  "lat": 34.68311,
+  "lon": 112.68832,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/2/22/20240815_Erlitou_Xia_Capital_Site_Museum_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "二里头夏都遗址博物馆",
+   "lat": 34.6832642,
+   "lon": 112.6886654,
+   "type": "tourism/museum",
+   "name": "二里头夏都遗址博物馆, Y022, 翟镇镇, 偃师区, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/7940847952"
+  },
+  {
+   "q": "二里头夏都遗址博物馆",
+   "lat": 34.6809341,
+   "lon": 112.6905671,
+   "type": "highway/bus_stop",
+   "name": "二里头夏都遗址博物馆, Y022, 翟镇镇, 偃师区, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/9555415771"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q85874740",
+ "coordSources": [
+  "wikidata:Q85874740 (34.68320,112.68870)",
+  "zh.wikipedia:二里头夏都遗址博物馆 (34.68311,112.68832)"
+ ]
+}

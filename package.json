@@ -1,0 +1,17 @@
+{
+  "name": "province3d-henan",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "3D 河南旅行景点地图/导览（单文件 HTML）",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "^3.0.0",
+    "esbuild": "^0.28.2",
+    "pbf": "^5.2.1",
+    "puppeteer-core": "^26.0.0",
+    "three": "^0.170.0"
+  }
+}

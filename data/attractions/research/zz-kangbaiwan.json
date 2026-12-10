@@ -1,0 +1,61 @@
+{
+ "id": "zz-kangbaiwan",
+ "name": "康百万庄园",
+ "en": "Kang Baiwan Manor",
+ "city": "郑州市",
+ "county": "巩义市",
+ "manifest": [
+  34.8158,
+  112.953
+ ],
+ "entity": {
+  "qid": "Q2145669",
+  "label": "康百万庄园",
+  "itemLabel": "康百万庄园",
+  "lat": 34.764285,
+  "lon": 112.947189,
+  "cat": "Kang Baiwan's Mansions",
+  "img": "Large 1407k68.jpg",
+  "zh": "康百万庄园",
+  "en": ""
+ },
+ "entityDistKm": 5.75,
+ "wiki": {
+  "title": "康百万庄园",
+  "intro": "康百万庄园位于河南省巩义市康店镇，庄园始建于明末清初。康百万家族前后十二代人在这个庄园生活，纵跨了明、清、民国三个时期400余年，庄园也从最初的半山腰一直建到了山顶。该庄园是一处典型的十七到十八世纪黄土高原上封建堡垒式的建筑。它背依邙山，面临洛水，从后人复制的庄园全貌图上看，庄园的所有建筑好像驮在一块巨型的龟背上，而龟的头部正好伸向河流，因而便有了“金龟探水”的称号。\n康百万庄园是中国三大地主庄园之一，1963年6月，康百万庄园被河南省人民政府列为重点文物保护单位，2001年6月，被国务院列为全国重点文物保护单位，2005年被批准为中国4A级旅游景区。",
+  "lat": 34.764285,
+  "lon": 112.947189,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/a/af/20250927_Kang_Baiwan%27s_Mansions_22.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "康百万庄园",
+   "lat": 34.763995,
+   "lon": 112.9446742,
+   "type": "building/yes",
+   "name": "康百万庄园, 连霍高速, 巩义市, 郑州市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1163044639"
+  },
+  {
+   "q": "康百万庄园",
+   "lat": 34.7632359,
+   "lon": 112.9458159,
+   "type": "highway/bus_stop",
+   "name": "康百万庄园, 连霍高速, 孝义街道, 巩义市, 郑州市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/9557337885"
+  },
+  {
+   "q": "康百万庄园",
+   "lat": 34.76551,
+   "lon": 112.94471,
+   "type": "tourism/attraction",
+   "name": "康百萬莊園, 连霍高速, 巩义市, 郑州市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/4416445594"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q2145669",
+ "coordSources": [
+  "wikidata:Q2145669 (34.76429,112.94719)",
+  "zh.wikipedia:康百万庄园 (34.76429,112.94719)"
+ ]
+}

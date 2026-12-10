@@ -1,0 +1,45 @@
+{
+ "id": "ay-wenzibowuguan",
+ "name": "中国文字博物馆",
+ "en": "National Museum of Chinese Writing",
+ "city": "安阳市",
+ "county": "北关区",
+ "manifest": [
+  36.1265,
+  114.335
+ ],
+ "entity": {
+  "qid": "Q4306360",
+  "label": "National Museum of Chinese Writing",
+  "itemLabel": "中國文字博物館",
+  "lat": 36.11237778,
+  "lon": 114.39383333,
+  "cat": "National Museum of Chinese Writing",
+  "img": "National Museum of Chinese Writing.jpg",
+  "zh": "中國文字博物館",
+  "en": ""
+ },
+ "entityDistKm": 5.51,
+ "wiki": {
+  "title": "中國文字博物館",
+  "intro": "中国文字博物馆位于中华人民共和国河南省安阳市北关区人民大道东段656号，是一所以“文字”为主题，兼具与文字相关的文物保护、陈列展示和科学研究三大功能为一体的专业博物馆，同时也是全球第一座以文字为主要“藏品”的国家级博物馆。中国文字博物馆位于中国八大古都之一，同时又有“文字之都”之称的河南省安阳市。总占地面积143亩，建筑面积34500平方米。",
+  "lat": 36.11237778,
+  "lon": 114.39383333,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/a/a1/20260403_National_Museum_of_Chinese_Writing_02.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "中国文字博物馆",
+   "lat": 36.1138835,
+   "lon": 114.3876512,
+   "type": "tourism/museum",
+   "name": "中国文字博物馆, 人民大道, 永明路街道, 北关区, 安阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/7214143185"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q4306360",
+ "coordSources": [
+  "wikidata:Q4306360 (36.11238,114.39383)",
+  "zh.wikipedia:中國文字博物館 (36.11238,114.39383)"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "id": "ly-museum",
+ "name": "洛阳博物馆",
+ "en": "Luoyang Museum",
+ "city": "洛阳市",
+ "county": "洛龙区",
+ "manifest": [
+  34.657,
+  112.449
+ ],
+ "entity": {
+  "qid": "Q3431632",
+  "label": "Luoyang Museum",
+  "itemLabel": "洛阳博物馆",
+  "lat": 34.6443,
+  "lon": 112.4456,
+  "cat": "Luoyang Museum",
+  "img": "New Luoyang City Museum - a.jpg",
+  "zh": "洛阳博物馆",
+  "en": "Luoyang_Museum"
+ },
+ "entityDistKm": 1.45,
+ "wiki": {
+  "title": "洛阳博物馆",
+  "intro": "洛阳博物馆，位于中华人民共和国河南省洛阳市，是一座综合性的历史博物馆，首批国家一级博物馆。该馆1958年5月始建于关林，1974年迁至西工区中州中路298号，2011年迁至洛龙区文博路新馆。新馆占地300亩，建筑面积6.2万平方米，其中地上面积4.2万平方米，地下2万平方米，总投资3.5亿元。建筑外形如方鼎屹立，寓意\"定鼎洛邑\"\"鼎立天下\"，主楼侧前方设有高45米象征唐代天枢的观光塔。馆内展览面积1.7万平方米，展出文物约1.1万件（套），设有“河洛文明”基本陈列及“珍宝展”“唐三彩展”“宫廷文物展”“石刻艺术展”“天香如绣——王绣牡丹艺术展”5个专题陈列。根据2012年评选，洛阳博物馆“镇馆之宝”有东汉⽯辟邪、曹魏⽩⽟杯、唐代三彩⿊釉⻢、清代⾦丝楠⽊塔等。2026年10月19日，该馆公告将闭馆改造一年。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Exterior%2C_Luoyang_Museum_20240929.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "洛阳博物馆",
+   "lat": 34.6442575,
+   "lon": 112.4457027,
+   "type": "tourism/museum",
+   "name": "洛阳博物馆, 文博路, 董庄社区, 安乐街道, 洛龙区, 洛阳市, 河南省, 471023, 中国",
+   "url": "https://www.openstreetmap.org/way/295599891"
+  },
+  {
+   "q": "洛阳博物馆",
+   "lat": 34.6425783,
+   "lon": 112.4440693,
+   "type": "highway/bus_stop",
+   "name": "洛阳博物馆, 文博路, 董庄社区, 安乐街道, 洛龙区, 洛阳市, 河南省, 471023, 中国",
+   "url": "https://www.openstreetmap.org/node/8140779786"
+  },
+  {
+   "q": "Luoyang Museum China",
+   "lat": 34.6442575,
+   "lon": 112.4457027,
+   "type": "tourism/museum",
+   "name": "洛阳博物馆, 文博路, 董庄社区, 安乐街道, 洛龙区, 洛阳市, 河南省, 471023, 中国",
+   "url": "https://www.openstreetmap.org/way/295599891"
+  },
+  {
+   "q": "Luoyang Museum China",
+   "lat": 34.7239038,
+   "lon": 112.6088595,
+   "type": "tourism/museum",
+   "name": "汉魏洛阳故城遗址博物馆, 白佃路, 翟泉村, 白马寺镇, 瀍河回族区, 洛阳市, 孟津区, 河南省, 471943, 中国",
+   "url": "https://www.openstreetmap.org/way/1358014354"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q3431632",
+ "coordSources": [
+  "wikidata:Q3431632 (34.64430,112.44560)"
+ ]
+}

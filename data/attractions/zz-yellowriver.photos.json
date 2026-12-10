@@ -1,0 +1,66 @@
+[
+ {
+  "file": "data/photos/zz-yellowriver_1.jpg",
+  "caption": "​主体为郑州黄河风景名胜区炎黄二帝巨型雕像",
+  "author": "夏至远行",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%82%8E%E9%BB%84%E4%BA%8C%E5%B8%9D%E5%B7%A8%E5%9E%8B%E5%A1%91%E5%83%8F%E8%BF%9C%E6%99%AF%E8%A7%86%E8%A7%92.JPG",
+  "source": "Wikimedia Commons",
+  "title": "炎黄二帝巨型塑像远景视角.JPG",
+  "date": "2013-08-30 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "炎黄二帝",
+    "黄河",
+    "Yan"
+   ],
+   "scenic": true,
+   "camera": "NIKON CORPORATION NIKON D3100",
+   "ownLoc": true,
+   "photoLikeness": 0.68,
+   "metrics": {
+    "edge": 0.0389,
+    "flat": 0.406,
+    "entropy": 2.78,
+    "bright": 151.1
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-yellowriver_2.jpg",
+  "caption": "Designer: Wu Shuhua; The main body is the gi",
+  "author": "夏至远行 (Travel on the summer solstice)",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%82%8E%E9%BB%84%E4%BA%8C%E5%B8%9D%E5%B7%A8%E5%9E%8B%E5%A1%91%E5%83%8F%E6%AD%A3%E9%9D%A2%E8%A7%86%E8%A7%92.JPG",
+  "source": "Wikimedia Commons",
+  "title": "炎黄二帝巨型塑像正面视角.JPG",
+  "date": "2013-08-30 1",
+  "width": 760,
+  "height": 479,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "炎黄二帝",
+    "Yan",
+    "Huang"
+   ],
+   "scenic": true,
+   "camera": "NIKON CORPORATION NIKON D3100",
+   "ownLoc": true,
+   "photoLikeness": 0.63,
+   "metrics": {
+    "edge": 0.04,
+    "flat": 0.501,
+    "entropy": 2.3,
+    "bright": 165.5
+   }
+  }
+ }
+]

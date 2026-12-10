@@ -1,0 +1,67 @@
+[
+ {
+  "file": "data/photos/xc-sanguo_1.jpg",
+  "caption": "​许昌春秋楼—— 文保碑",
+  "author": "Zhangzhugang",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xuchang_Chunqiu_Lou_2013.09.01_14-30-41.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Xuchang Chunqiu Lou 2013.09.01 14-30-41.jpg",
+  "date": "2013-09-01 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Xuchang Confucian Temple (depth 1)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "geoKm": 0.4,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "春秋楼",
+    "Chunqiu"
+   ],
+   "camera": "Canon Canon EOS 6D",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0675,
+    "flat": 0.013,
+    "entropy": 3.21,
+    "bright": 118.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/xc-sanguo_2.jpg",
+  "caption": "Chunqiu Lou, Xuchang",
+  "author": "沈澄心",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chunqiu_Lou,_Xuchang_20240812_02.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Chunqiu Lou, Xuchang 20240812 02.jpg",
+  "date": "2024-08-12 1",
+  "width": 760,
+  "height": 570,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Chunqiu Lou (Xuchang) (depth 0)",
+   "geoKm": 0.33,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Chunqiu"
+   ],
+   "camera": "HONOR NTH-AN00",
+   "ownLoc": true,
+   "photoLikeness": 0.79,
+   "metrics": {
+    "edge": 0.0393,
+    "flat": 0.09,
+    "entropy": 2.25,
+    "bright": 125.8
+   }
+  }
+ }
+]

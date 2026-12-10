@@ -1,0 +1,77 @@
+{
+ "id": "zz-shaolin",
+ "name": "嵩山少林景区",
+ "en": "Shaolin Temple",
+ "city": "郑州市",
+ "county": "登封市",
+ "manifest": [
+  34.5073,
+  112.9416
+ ],
+ "entity": {
+  "qid": "Q232771",
+  "label": "少林寺",
+  "itemLabel": "少林寺",
+  "lat": 34.50709,
+  "lon": 112.93569,
+  "cat": "Shaolin Monastery",
+  "img": "Shaolinsi.JPG",
+  "zh": "少林寺",
+  "en": "Shaolin_Monastery"
+ },
+ "entityDistKm": 0.54,
+ "wiki": {
+  "title": "少林寺",
+  "intro": "少林寺，是位于中华人民共和国河南省郑州市登封市少林街道嵩山五乳峰下的一座佛寺，由于其坐落于嵩山腹地少室山的茂密丛林之中，故名“少林寺”。少林寺始建于北魏太和十九年（495年），距今1500余年，是汉传佛教的禅宗祖庭，现属曹洞宗。少林寺因其历代少林武僧潜心研创和不断发展的少林功夫而知名。少林寺在中国大陆对外交流中占据重要地位，吸引了海内外民众及名流、政要、高僧、佛友等各阶层人士前来观光、拜访、朝圣、交流。\n目前，少林寺是中国国家5A级旅游景区、全球低碳生态景区、中国宗教界爱国主义教育基地、中国敬老爱老助老教育基地。另外，包括少林寺常住院、塔林和初祖庵在内的“天地之中建筑群”被评为世界文化遗产。少林寺现任住持是释印乐。",
+  "lat": 34.50708333,
+  "lon": 112.93569444,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/0/09/Shaolinsi.JPG?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "嵩山少林景区",
+   "lat": 31.7104369,
+   "lon": 117.238689,
+   "type": "amenity/school",
+   "name": "合肥市第六十八中学(南校区), 玉屏南路, 临湖吉园, 临湖社区, 合肥经济技术开发区, 蜀山区, 合肥市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/way/845782411"
+  },
+  {
+   "q": "嵩山少林景区",
+   "lat": 31.7113044,
+   "lon": 117.2394499,
+   "type": "amenity/hospital",
+   "name": "临湖社区卫生服务中心, 玉屏南路, 临湖吉园, 临湖社区, 合肥经济技术开发区, 蜀山区, 合肥市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/way/845782410"
+  },
+  {
+   "q": "嵩山少林景区",
+   "lat": 31.7121649,
+   "lon": 117.2394759,
+   "type": "amenity/kindergarten",
+   "name": "临湖社区幼儿园, 玉屏南路, 临湖吉园, 临湖社区, 合肥经济技术开发区, 蜀山区, 合肥市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/way/845782407"
+  },
+  {
+   "q": "Shaolin Temple China",
+   "lat": 24.9224664,
+   "lon": 118.6098168,
+   "type": "amenity/place_of_worship",
+   "name": "泉州少林寺, 南禅路, 少林社区, 东湖街道, 泉州市, 丰泽区, 鲤城区, 泉州市, 福建省, 362000, 中国",
+   "url": "https://www.openstreetmap.org/way/294951082"
+  },
+  {
+   "q": "Shaolin Temple China",
+   "lat": 34.5120798,
+   "lon": 112.9421375,
+   "type": "tourism/attraction",
+   "name": "少林寺武术馆, Z011, 登封市, 郑州市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/10722922806"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q232771",
+ "coordSources": [
+  "wikidata:Q232771 (34.50709,112.93569)",
+  "zh.wikipedia:少林寺 (34.50708,112.93569)"
+ ]
+}

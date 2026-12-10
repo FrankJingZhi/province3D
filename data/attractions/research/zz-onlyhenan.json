@@ -1,0 +1,24 @@
+{
+ "id": "zz-onlyhenan",
+ "name": "只有河南·戏剧幻城",
+ "en": "Only Henan",
+ "city": "郑州市",
+ "county": "中牟县",
+ "manifest": [
+  34.846,
+  113.995
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "只有河南",
+   "lat": 34.7362124,
+   "lon": 101.6145551,
+   "type": "place/city",
+   "name": "河南县, 河南蒙古族自治县, 黄南藏族自治州, 青海省, 811500, 中国",
+   "url": "https://www.openstreetmap.org/node/9210269933"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "file": "data/photos/ay-taihang_1.jpg",
+  "caption": "Taihang Mountain, Linzhou, Henan.",
+  "author": "Ngguls",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_2.jpg",
+  "source": "Wikimedia Commons",
+  "title": "林州太行天路景区风光 2020-10-16 2.jpg",
+  "date": "2020-10-16 1",
+  "width": 1040,
+  "height": 781,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "太行天路",
+    "Taihang",
+    "Grand"
+   ],
+   "scenic": true,
+   "camera": "Redmi K30 5G Xiaomi",
+   "ownLoc": true,
+   "photoLikeness": 0.93,
+   "metrics": {
+    "edge": 0.061,
+    "flat": 0.0,
+    "entropy": 2.8,
+    "bright": 143.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/ay-taihang_2.jpg",
+  "caption": "Taihang Mountain in Linzhou, Henan.",
+  "author": "Ngguls",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%B1%B1%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16.jpg",
+  "source": "Wikimedia Commons",
+  "title": "林州太行山景区风光 2020-10-16.jpg",
+  "date": "2020-10-16 1",
+  "width": 760,
+  "height": 571,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Taihang",
+    "Grand",
+    "Canyon"
+   ],
+   "scenic": true,
+   "camera": "Redmi K30 5G Xiaomi",
+   "ownLoc": true,
+   "photoLikeness": 0.79,
+   "metrics": {
+    "edge": 0.0372,
+    "flat": 0.159,
+    "entropy": 3.26,
+    "bright": 114.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/ay-taihang_3.jpg",
+  "caption": "Taihang Mountain, Linzhou, Henan.",
+  "author": "Ngguls",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E5%B7%9E%E5%A4%AA%E8%A1%8C%E5%A4%A9%E8%B7%AF%E6%99%AF%E5%8C%BA%E9%A3%8E%E5%85%89_2020-10-16_3.jpg",
+  "source": "Wikimedia Commons",
+  "title": "林州太行天路景区风光 2020-10-16 3.jpg",
+  "date": "2020-10-16 1",
+  "width": 760,
+  "height": 571,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "太行天路",
+    "Taihang",
+    "Grand"
+   ],
+   "scenic": true,
+   "camera": "Redmi K30 5G Xiaomi",
+   "ownLoc": true,
+   "photoLikeness": 0.73,
+   "metrics": {
+    "edge": 0.0279,
+    "flat": 0.009,
+    "entropy": 2.38,
+    "bright": 151.1
+   }
+  }
+ }
+]

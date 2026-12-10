@@ -1,0 +1,60 @@
+[
+ {
+  "file": "data/photos/ly-yingtianmen_1.jpg",
+  "caption": "Museum of the site of Yingtian Gate",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20231119_Yingtian_Gate_02.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20231119 Yingtian Gate 02.jpg",
+  "date": "2023-11-19 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.42,
+   "nameInMeta": "title/desc",
+   "scenic": true,
+   "camera": "DJI FC3170",
+   "ownLoc": true,
+   "photoLikeness": 0.88,
+   "metrics": {
+    "edge": 0.0577,
+    "flat": 0.142,
+    "entropy": 2.8,
+    "bright": 154.2
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-yingtianmen_2.jpg",
+  "caption": "​隋代石狮，出土于隋唐洛阳城宫城遗址应天门东侧，国家一级文物",
+  "author": "Baomi",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stone_Lion.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Stone Lion.jpg",
+  "date": "2023-01-10 1",
+  "width": 760,
+  "height": 570,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "应天门"
+   ],
+   "subject": "people/objects",
+   "camera": "SONY DSC-TX300",
+   "ownLoc": true,
+   "photoLikeness": 0.62,
+   "metrics": {
+    "edge": 0.0243,
+    "flat": 0.189,
+    "entropy": 2.05,
+    "bright": 63.9
+   }
+  }
+ }
+]

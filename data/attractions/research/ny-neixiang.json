@@ -1,0 +1,45 @@
+{
+ "id": "ny-neixiang",
+ "name": "内乡县衙",
+ "en": "Neixiang County Yamen",
+ "city": "南阳市",
+ "county": "内乡县",
+ "manifest": [
+  33.05,
+  111.849
+ ],
+ "entity": {
+  "qid": "Q10894711",
+  "label": "内乡县衙",
+  "itemLabel": "内乡县衙",
+  "lat": 33.050046,
+  "lon": 111.843722,
+  "cat": "Neixiang County Yamen Museum",
+  "img": "Xianya waimen.png",
+  "zh": "内乡县衙",
+  "en": ""
+ },
+ "entityDistKm": 0.49,
+ "wiki": {
+  "title": "内乡县衙",
+  "intro": "内乡县衙，又称菊潭古治，位于中华人民共和国河南省南阳市内乡县，是中国境内保存最完好的清代县级官署衙门，现存建筑群为清光绪年间营建，经历明、清、民国一直到文革时期均为内乡县治所，它是中国古代郡县制县级衙门的历史标本，享有“龙头在北京，龙尾在内乡”、“北有故宫，南有县衙”、“一座内乡衙，半部官文化”、“中华大地绝无仅有的历史标本”的美誉。1984年获中华人民共和国文化部批准为中国大陆唯一一家县衙博物馆，内乡县衙博物馆主要以复原陈列为主，以突出衙门文化特点的展览为辅，共分32个展室，展出面积3600平方米，并有模仿古代知县登堂审案的表演。1996年以来先后获列为全国重点文物保护单位和中国国家4A级旅游景区。",
+  "lat": 33.05004611,
+  "lon": 111.84372194,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/1/1c/%E5%86%85%E4%B9%A1%E5%8E%BF%E8%A1%99%E6%AD%A3%E5%A0%822019.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "内乡县衙",
+   "lat": 33.0504805,
+   "lon": 111.8431586,
+   "type": "tourism/museum",
+   "name": "内乡县衙博物馆, 甬道, 城关镇, 内乡县, 南阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1285633859"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q10894711",
+ "coordSources": [
+  "wikidata:Q10894711 (33.05005,111.84372)",
+  "zh.wikipedia:内乡县衙 (33.05005,111.84372)"
+ ]
+}

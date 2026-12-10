@@ -1,0 +1,70 @@
+{
+ "id": "jz-chenjiagou",
+ "name": "陈家沟太极拳",
+ "en": "Chenjiagou",
+ "city": "焦作市",
+ "county": "温县",
+ "manifest": [
+  34.931,
+  113.117
+ ],
+ "entity": {
+  "qid": "Q1070071",
+  "label": "Chenjiagou",
+  "itemLabel": "陈家沟",
+  "lat": 34.940189,
+  "lon": 113.14863,
+  "cat": "",
+  "img": "",
+  "zh": "",
+  "en": ""
+ },
+ "entityDistKm": 3.06,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "陈家沟太极拳",
+   "lat": 37.5826531,
+   "lon": 121.0799125,
+   "type": "landuse/construction",
+   "name": "万华磁山全球开发设计中心, 烟台经济技术开发区, 福山区, 烟台市, 山东省, 265500, 中国",
+   "url": "https://www.openstreetmap.org/way/1104995479"
+  },
+  {
+   "q": "陈家沟太极拳",
+   "lat": 37.5822949,
+   "lon": 121.0830421,
+   "type": "highway/bus_stop",
+   "name": "万华磁山全球开发设计中心, S304, 古现街道, 烟台经济技术开发区, 福山区, 烟台市, 山东省, 265500, 中国",
+   "url": "https://www.openstreetmap.org/node/9740559257"
+  },
+  {
+   "q": "Chenjiagou China",
+   "lat": 34.94046,
+   "lon": 113.141601,
+   "type": "place/village",
+   "name": "陈沟, 温县, 焦作市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/6743690683"
+  },
+  {
+   "q": "Chenjiagou China",
+   "lat": 37.1931,
+   "lon": 102.802,
+   "type": "place/village",
+   "name": "陈家沟, 抓喜秀龙镇, 天祝藏族自治县, 武威市, 甘肃省, 中国",
+   "url": "https://www.openstreetmap.org/node/5993503785"
+  },
+  {
+   "q": "Chenjiagou China",
+   "lat": 35.7366027,
+   "lon": 104.0789851,
+   "type": "place/village",
+   "name": "陈家沟, 马坡乡, 榆中县, 兰州市, 甘肃省, 中国",
+   "url": "https://www.openstreetmap.org/node/4715242111"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q1070071",
+ "coordSources": [
+  "wikidata:Q1070071 (34.94019,113.14863)"
+ ]
+}

@@ -1,0 +1,99 @@
+[
+ {
+  "file": "data/photos/kf-daxiangguo_1.jpg",
+  "caption": "Xiangguo Temple, Kaifeng",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250622_Xiangguo_Temple_07.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20250622 Xiangguo Temple 07.jpg",
+  "date": "2025-06-22 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Daxiangguo Temple (depth 0)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "nameInMeta": "category",
+   "keywords": [
+    "Daxiangguo"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.068,
+    "flat": 0.005,
+    "entropy": 3.23,
+    "bright": 157.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/kf-daxiangguo_2.jpg",
+  "caption": "Buddhist Temple with statue of 1048 arms car",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daxiangguo_Temple_-_Arhat_Hall_01.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Daxiangguo Temple - Arhat Hall 01.jpg",
+  "date": "2010-11-12 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Daxiangguo Temple (depth 0)",
+   "geoKm": 0.5,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Daxiangguo"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.88,
+   "metrics": {
+    "edge": 0.0544,
+    "flat": 0.159,
+    "entropy": 3.11,
+    "bright": 118.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/kf-daxiangguo_3.jpg",
+  "caption": "Daxiangguo Temple (Daxiangguosi) in Kaifeng,",
+  "author": "Zhangmoon618",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Daxiangguosi_1.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Daxiangguosi 1.jpg",
+  "date": "2008-07-23",
+  "width": 760,
+  "height": 570,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Daxiangguo Temple (depth 0)",
+   "geoKm": 0.77,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Daxiangguo"
+   ],
+   "scenic": true,
+   "camera": "EASTMAN KODAK COMPANY KODAK EASYSHARE M883 ZOOM DI",
+   "ownLoc": true,
+   "photoLikeness": 0.91,
+   "metrics": {
+    "edge": 0.0424,
+    "flat": 0.034,
+    "entropy": 3.85,
+    "bright": 150.0
+   }
+  }
+ }
+]

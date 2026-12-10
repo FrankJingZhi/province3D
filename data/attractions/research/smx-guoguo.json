@@ -1,0 +1,40 @@
+{
+ "id": "smx-guoguo",
+ "name": "虢国博物馆",
+ "en": "Guo State Museum",
+ "city": "三门峡市",
+ "county": "湖滨区",
+ "manifest": [
+  34.781,
+  111.198
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "虢国博物馆",
+   "lat": 34.7866853,
+   "lon": 111.2045886,
+   "type": "tourism/museum",
+   "name": "虢国博物馆, 虢博路, 湖滨街道, 湖滨区, 三门峡市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1356111062"
+  },
+  {
+   "q": "虢国博物馆",
+   "lat": 34.7875366,
+   "lon": 111.2054586,
+   "type": "highway/bus_stop",
+   "name": "虢国博物馆, 虢博路, 湖滨街道, 湖滨区, 三门峡市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/9069820410"
+  },
+  {
+   "q": "Guo State Museum China",
+   "lat": 29.0336689,
+   "lon": 115.9348982,
+   "type": "tourism/museum",
+   "name": "南昌汉代海昏侯国遗址博物馆, 龙隐路, 观咀街道社区, 观咀, 联合村, 大塘坪镇, 新建区, 南昌市, 江西省, 中国",
+   "url": "https://www.openstreetmap.org/relation/20148055"
+  }
+ ]
+}

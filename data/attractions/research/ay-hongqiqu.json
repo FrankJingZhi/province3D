@@ -1,0 +1,60 @@
+{
+ "id": "ay-hongqiqu",
+ "name": "红旗渠",
+ "en": "Red Flag Canal",
+ "city": "安阳市",
+ "county": "林州市",
+ "manifest": [
+  36.305,
+  113.783
+ ],
+ "entity": {
+  "qid": "Q825310",
+  "label": "Red Flag Canal",
+  "itemLabel": "红旗渠",
+  "lat": 36.35241,
+  "lon": 113.75953,
+  "cat": "Hongqi Canal",
+  "img": "RedFlagCanal TigersMouthCliff.jpg",
+  "zh": "红旗渠",
+  "en": "Red_Flag_Canal"
+ },
+ "entityDistKm": 5.68,
+ "wiki": {
+  "title": "红旗渠",
+  "intro": "红旗渠（原名引漳入林工程），是位于中国河南省林州市（原林县）穿越太行山区的人工引水渠。干渠长70.6公里，干渠、支渠、斗渠共计全长约1500公里，由于多处渠段位于山腰的悬崖峭壁上，因此获誉为“人工天河”。\n红旗渠旅游景区现为中国国家5A级旅游景区、国家水利风景区和国家重点文物保护单位，也成为林州市的主要象征；引申为“中国共产党人精神谱系第一批伟大精神”中的红旗渠精神。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/4/42/20260815_Red_Flag_Canal_04.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "红旗渠",
+   "lat": 36.2616973,
+   "lon": 113.7552235,
+   "type": "waterway/canal",
+   "name": "红旗渠, 安阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/6705496"
+  },
+  {
+   "q": "红旗渠",
+   "lat": 36.2742125,
+   "lon": 113.7721285,
+   "type": "waterway/canal",
+   "name": "红旗渠, 林州市, 安阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/931794636"
+  },
+  {
+   "q": "Red Flag Canal China",
+   "lat": 36.2616973,
+   "lon": 113.7552235,
+   "type": "waterway/canal",
+   "name": "红旗渠, 安阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/6705496"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q825310",
+ "coordSources": [
+  "wikidata:Q825310 (36.35241,113.75953)"
+ ]
+}

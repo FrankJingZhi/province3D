@@ -1,0 +1,48 @@
+{
+ "id": "xx-baoquan",
+ "name": "宝泉旅游区",
+ "en": "Baoquan",
+ "city": "新乡市",
+ "county": "辉县市",
+ "manifest": [
+  35.567,
+  113.489
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "宝泉旅游区",
+   "lat": 35.4737552,
+   "lon": 113.4519776,
+   "type": "tourism/attraction",
+   "name": "宝泉旅游区, 沿太行高速, 荒庄, 西沈庄村, 辉县市, 新乡市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1337004835"
+  },
+  {
+   "q": "Baoquan China",
+   "lat": 48.1578677,
+   "lon": 126.2120987,
+   "type": "boundary/administrative",
+   "name": "宝泉镇, 克东县, 齐齐哈尔市, 黑龙江省, 161000, 中国",
+   "url": "https://www.openstreetmap.org/relation/10703816"
+  },
+  {
+   "q": "Baoquan China",
+   "lat": 45.6836638,
+   "lon": 127.4281874,
+   "type": "place/village",
+   "name": "宝泉村, 哈尔滨市, 黑龙江省, 中国",
+   "url": "https://www.openstreetmap.org/node/6440093725"
+  },
+  {
+   "q": "Baoquan China",
+   "lat": 43.2710172,
+   "lon": 128.1800563,
+   "type": "place/village",
+   "name": "宝泉村, 敦化市, 延边朝鲜族自治州, 吉林省, 133716, 中国",
+   "url": "https://www.openstreetmap.org/node/2677857052"
+  }
+ ]
+}

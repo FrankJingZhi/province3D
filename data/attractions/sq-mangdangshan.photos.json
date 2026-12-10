@@ -1,0 +1,95 @@
+[
+ {
+  "file": "data/photos/sq-mangdangshan_1.jpg",
+  "caption": "Shangqiu-Yongcheng area, eastern Henan Provi",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mangdang_Mountain_Han_Tombs.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Mangdang Mountain Han Tombs.jpg",
+  "date": "2008-11-29 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 5.26,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Mangdang"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0714,
+    "flat": 0.0,
+    "entropy": 3.02,
+    "bright": 108.1
+   }
+  }
+ },
+ {
+  "file": "data/photos/sq-mangdangshan_2.jpg",
+  "caption": "Shangqiu-Yongcheng area, eastern Henan Provi",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liang_State_Tombs,_Mangdang_Mountain_-_10286573254.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Liang State Tombs, Mangdang Mountain - 10286573254.jpg",
+  "date": "2008-11-29 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 5.58,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Mangdang"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.74,
+   "metrics": {
+    "edge": 0.0376,
+    "flat": 0.147,
+    "entropy": 2.07,
+    "bright": 124.3
+   }
+  }
+ },
+ {
+  "file": "data/photos/sq-mangdangshan_3.jpg",
+  "caption": "Shangqiu-Yongcheng area, eastern Henan Provi",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Liang_State_Tombs,_Mangdang_Mountain_-_10286722725.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Liang State Tombs, Mangdang Mountain - 10286722725.jpg",
+  "date": "2008-11-29 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 5.58,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Mangdang"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.63,
+   "metrics": {
+    "edge": 0.0262,
+    "flat": 0.29,
+    "entropy": 2.94,
+    "bright": 117.1
+   }
+  }
+ }
+]

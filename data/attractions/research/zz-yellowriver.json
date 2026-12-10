@@ -1,0 +1,24 @@
+{
+ "id": "zz-yellowriver",
+ "name": "黄河文化公园",
+ "en": "Yellow River Cultural Park",
+ "city": "郑州市",
+ "county": "惠济区",
+ "manifest": [
+  34.9256,
+  113.567
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "黄河文化公园",
+   "lat": 34.9475818,
+   "lon": 113.517007,
+   "type": "highway/bus_stop",
+   "name": "黄河文化公园, 江山路, 古荥镇, 惠济区, 郑州市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/13318660642"
+  }
+ ]
+}

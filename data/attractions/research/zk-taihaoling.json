@@ -1,0 +1,32 @@
+{
+ "id": "zk-taihaoling",
+ "name": "太昊伏羲陵",
+ "en": "Taihao Mausoleum",
+ "city": "周口市",
+ "county": "淮阳区",
+ "manifest": [
+  33.738,
+  114.885
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "太昊伏羲陵",
+   "lat": 32.0676157,
+   "lon": 112.2324425,
+   "type": "highway/motorway_junction",
+   "name": "苏岭路入口（西向）, 襄江大道辅路, 东津世纪城21区-碧波亭, 东津新区, 六两河街道, 襄州区, 襄阳市, 湖北省, 441100, 中国",
+   "url": "https://www.openstreetmap.org/node/9350439576"
+  },
+  {
+   "q": "Taihao Mausoleum China",
+   "lat": 33.7530033,
+   "lon": 114.8822769,
+   "type": "historic/heritage",
+   "name": "太昊陵庙, 龙都大道中路, 淮宁街道, 北关村, 淮阳区, 周口市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1448659406"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "file": "data/photos/ly-laojunshan_1.jpg",
+  "caption": "Điện Linh Quan, một ngôi điện trên núi Lão Q",
+  "author": "Nyx Ning",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%90i%E1%BB%87n_Linh_Quan,_n%C3%BAi_L%C3%A3o_Qu%C3%A2n.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Điện Linh Quan, núi Lão Quân.jpg",
+  "date": "2020-08-01",
+  "width": 1040,
+  "height": 780,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Laojun Mountain (Luoyang) (depth 0)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "nameInMeta": "category",
+   "keywords": [
+    "Laojun"
+   ],
+   "ownLoc": true,
+   "photoLikeness": 0.81,
+   "metrics": {
+    "edge": 0.0462,
+    "flat": 0.245,
+    "entropy": 2.81,
+    "bright": 153.6
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-laojunshan_2.jpg",
+  "caption": "The Golden Summit Taoist temple complex at t",
+  "author": "祝鱼贵",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260819_Laojun_Mountain_Golden_Summit_Taoist_Temples_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20260819 Laojun Mountain Golden Summit Taoist Temples 03.jpg",
+  "date": "2026-08-19 1",
+  "width": 760,
+  "height": 571,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Laojun Mountain (Luoyang) (depth 0)",
+   "geoKm": 0.83,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Laojun"
+   ],
+   "scenic": true,
+   "camera": "Xiaomi Redmi K60",
+   "ownLoc": true,
+   "photoLikeness": 0.73,
+   "metrics": {
+    "edge": 0.04,
+    "flat": 0.328,
+    "entropy": 2.93,
+    "bright": 150.9
+   }
+  }
+ }
+]

@@ -1,0 +1,17 @@
+node_modules/
+.cache/
+dist/
+shots/
+site/
+tools/__pycache__/
+.DS_Store
+# 由 tools/assemble_data.mjs 与 tools/encode_photos.py 生成
+build/attractions.json
+build/excluded.json
+build/photos/
+# 原始数据（体积大，可由 tools/ 重新抓取）
+data/dem/
+data/rivers/
+data/cache/
+data/photos/candidates/
+data/backup_*/

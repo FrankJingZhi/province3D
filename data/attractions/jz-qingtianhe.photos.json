@@ -1,0 +1,30 @@
+[
+ {
+  "file": "data/photos/jz-qingtianhe_1.jpg",
+  "caption": "青天河",
+  "author": "空之境界",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%A4%A9%E6%B2%B3_-_panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "title": "青天河 - panoramio.jpg",
+  "date": "Taken on 4 O",
+  "width": 1040,
+  "height": 780,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 9.28,
+   "nameInMeta": "title/desc",
+   "scenic": true,
+   "camera": "Samsung Techwin ",
+   "ownLoc": true,
+   "photoLikeness": 0.53,
+   "metrics": {
+    "edge": 0.0131,
+    "flat": 0.237,
+    "entropy": 2.49,
+    "bright": 125.1
+   }
+  }
+ }
+]

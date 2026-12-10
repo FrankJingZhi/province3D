@@ -1,0 +1,98 @@
+[
+ {
+  "file": "data/photos/zz-kangbaiwan_1.jpg",
+  "caption": "Millionnaire's Mansion from Qing era, Gongyi",
+  "author": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kang_Baiwan_Manor_(15123484339).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Kang Baiwan Manor (15123484339).jpg",
+  "date": "2014-09-21 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Kang Baiwan's Mansions (depth 0)",
+   "geoKm": 5.64,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Kang",
+    "Baiwan"
+   ],
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.93,
+   "metrics": {
+    "edge": 0.0601,
+    "flat": 0.003,
+    "entropy": 2.83,
+    "bright": 138.3
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-kangbaiwan_2.jpg",
+  "caption": "Millionnaire's Mansion from Qing era, Gongyi",
+  "author": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kang_Baiwan_Manor_(15123513160).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Kang Baiwan Manor (15123513160).jpg",
+  "date": "2014-09-21 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Kang Baiwan's Mansions (depth 0)",
+   "geoKm": 5.64,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Kang",
+    "Baiwan"
+   ],
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.92,
+   "metrics": {
+    "edge": 0.0561,
+    "flat": 0.0,
+    "entropy": 2.5,
+    "bright": 135.3
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-kangbaiwan_3.jpg",
+  "caption": "Millionnaire's Mansion from Qing era, Gongyi",
+  "author": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kang_Baiwan_Manor_(15123540440).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Kang Baiwan Manor (15123540440).jpg",
+  "date": "2014-09-21 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Kang Baiwan's Mansions (depth 0)",
+   "geoKm": 5.64,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Kang",
+    "Baiwan"
+   ],
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.9,
+   "metrics": {
+    "edge": 0.053,
+    "flat": 0.023,
+    "entropy": 2.2,
+    "bright": 137.1
+   }
+  }
+ }
+]

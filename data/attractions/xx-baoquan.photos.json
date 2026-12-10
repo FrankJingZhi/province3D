@@ -1,0 +1,53 @@
+[
+ {
+  "file": "data/photos/xx-baoquan_1.jpg",
+  "caption": "Baoquan Reservoir",
+  "author": "Steven Sun",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baoquan_Reservoir_20260508.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Baoquan Reservoir 20260508.jpg",
+  "date": "2026-05-08",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "camera": "SONY ILCE-7M3",
+   "ownLoc": true,
+   "photoLikeness": 0.86,
+   "metrics": {
+    "edge": 0.0375,
+    "flat": 0.033,
+    "entropy": 3.6,
+    "bright": 128.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/xx-baoquan_2.jpg",
+  "caption": "Bronze Plate for Printing \"Xingding Baoquan\"",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251026_Bronze_Plate_for_Printing_%22Xingding_Baoquan%22.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20251026 Bronze Plate for Printing \"Xingding Baoquan\".jpg",
+  "date": "2025-10-26 1",
+  "width": 760,
+  "height": 1140,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "camera": "Canon Canon EOS R8",
+   "photoLikeness": 0.69,
+   "metrics": {
+    "edge": 0.0357,
+    "flat": 0.264,
+    "entropy": 2.41,
+    "bright": 142.1
+   }
+  }
+ }
+]

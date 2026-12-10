@@ -1,0 +1,93 @@
+[
+ {
+  "file": "data/photos/ny-konglong_1.jpg",
+  "caption": "Xixia, southern Henan Province. Complete ind",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xixia_Dinosaur_Park_16.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Xixia Dinosaur Park 16.jpg",
+  "date": "2010-11-20 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Dinosaur"
+   ],
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0672,
+    "flat": 0.08,
+    "entropy": 3.59,
+    "bright": 128.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/ny-konglong_2.jpg",
+  "caption": "Xixia, southern Henan Province. Complete ind",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinosaur_Egg_Museum,_Xixia_Dinosaur_Park-_Dinosaur_Egg_Nest_02.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Dinosaur Egg Museum, Xixia Dinosaur Park- Dinosaur Egg Nest 02.jpg",
+  "date": "2010-11-20 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Dinosaur"
+   ],
+   "subject": "people/objects",
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.9,
+   "metrics": {
+    "edge": 0.0433,
+    "flat": 0.012,
+    "entropy": 3.33,
+    "bright": 105.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/ny-konglong_3.jpg",
+  "caption": "Xixia, southern Henan Province. Complete ind",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinosaur_Egg_Museum,_Xixia_Dinosaur_Park-_Dinosaur_Egg_Nest_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Dinosaur Egg Museum, Xixia Dinosaur Park- Dinosaur Egg Nest 03.jpg",
+  "date": "2010-11-20 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Dinosaur"
+   ],
+   "subject": "people/objects",
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.86,
+   "metrics": {
+    "edge": 0.0389,
+    "flat": 0.0,
+    "entropy": 3.12,
+    "bright": 102.5
+   }
+  }
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "id": "zz-guangxingtai",
+ "name": "观星台·嵩阳书院",
+ "en": "Gaocheng Observatory",
+ "city": "郑州市",
+ "county": "登封市",
+ "manifest": [
+  34.4926,
+  113.0435
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "观星台",
+   "lat": 34.4026169,
+   "lon": 113.1406686,
+   "type": "boundary/protected_area",
+   "name": "观星台, 登封市, 郑州市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/503148602"
+  },
+  {
+   "q": "观星台",
+   "lat": 40.424033,
+   "lon": 117.8355574,
+   "type": "natural/peak",
+   "name": "观星台, 承德市, 河北省, 中国",
+   "url": "https://www.openstreetmap.org/node/8218661416"
+  },
+  {
+   "q": "Gaocheng Observatory China",
+   "lat": 34.4026169,
+   "lon": 113.1406686,
+   "type": "boundary/protected_area",
+   "name": "观星台, 登封市, 郑州市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/503148602"
+  }
+ ]
+}

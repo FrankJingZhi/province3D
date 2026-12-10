@@ -1,0 +1,24 @@
+{
+ "id": "sq-mangdangshan",
+ "name": "芒砀山",
+ "en": "Mangdang Mountain",
+ "city": "商丘市",
+ "county": "永城市",
+ "manifest": [
+  34.208,
+  116.471
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "芒砀山",
+   "lat": 34.1920114,
+   "lon": 116.4968217,
+   "type": "natural/peak",
+   "name": "芒砀山, 商丘市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/5680825165"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "id": "kf-kaifengfu",
+ "name": "开封府",
+ "en": "Kaifeng Fu",
+ "city": "开封市",
+ "county": "鼓楼区",
+ "manifest": [
+  34.7955,
+  114.348
+ ],
+ "entity": {
+  "qid": "Q11065738",
+  "label": "Kaifeng Fu",
+  "itemLabel": "開封府",
+  "lat": 34.789891801,
+  "lon": 114.347170111,
+  "cat": "",
+  "img": "",
+  "zh": "开封府",
+  "en": ""
+ },
+ "entityDistKm": 0.63,
+ "wiki": {
+  "title": "开封府",
+  "intro": "开封府是中国历史上的一个首府名，治所位于今河南省开封市境内，管辖范围达今许昌市、郑州市、新乡市、周口市境。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/5/53/%E5%BC%80%E5%B0%81%E5%BA%9C%E4%BD%8D%E7%BD%AE%E5%9B%BE1820.svg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "开封府",
+   "lat": 34.790564,
+   "lon": 114.3411117,
+   "type": "leisure/park",
+   "name": "开封府, 州桥街道, 鼓楼区, 顺河回族区, 开封市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/9921656"
+  },
+  {
+   "q": "Kaifeng Fu China",
+   "lat": 34.7720005,
+   "lon": 114.3490527,
+   "type": "railway/station",
+   "name": "开封, 开封站前广场, 官坊街道, 大李庄社区, 禹王台区, 顺河回族区, 开封市, 河南省, 475001, 中国",
+   "url": "https://www.openstreetmap.org/node/3476981835"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q11065738",
+ "coordSources": [
+  "wikidata:Q11065738 (34.78989,114.34717)"
+ ]
+}

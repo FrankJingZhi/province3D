@@ -1,0 +1,28 @@
+[
+ {
+  "file": "data/photos/jz-shennongshan_1.jpg",
+  "caption": "The Chinese sage Shinnô (Ch. Shen Nong [Shen",
+  "author": "Sugiura Jôi",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sugiura_J%C3%B4i_-_Tsuba_with_the_Legendary_Chinese_ruler_Shinn%C3%B4_-_Walters_51369_-_Mark_A.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Sugiura Jôi - Tsuba with the Legendary Chinese ruler Shinnô - Walters 51369 - Mark A.jpg",
+  "date": "between 1701",
+  "width": 1040,
+  "height": 1523,
+  "evidenceWeak": true,
+  "evidence": {
+   "keywords": [
+    "Shennong"
+   ],
+   "photoLikeness": 0.62,
+   "metrics": {
+    "edge": 0.0249,
+    "flat": 0.0,
+    "entropy": 0.52,
+    "bright": 40.9
+   }
+  }
+ }
+]

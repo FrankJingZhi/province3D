@@ -1,0 +1,69 @@
+{
+ "id": "ay-yinxu",
+ "name": "殷墟",
+ "en": "Yinxu",
+ "city": "安阳市",
+ "county": "殷都区",
+ "manifest": [
+  36.126,
+  114.324
+ ],
+ "entity": {
+  "qid": "Q464904",
+  "label": "Yinxu",
+  "itemLabel": "殷墟",
+  "lat": 36.1225,
+  "lon": 114.318611111,
+  "cat": "Yinxu",
+  "img": "26120-Anyang (49086436522).jpg",
+  "zh": "殷墟",
+  "en": "Yinxu"
+ },
+ "entityDistKm": 0.62,
+ "wiki": {
+  "title": "殷墟",
+  "intro": "殷墟是中国商朝后期王都遗址，位于河南安阳市，以殷都区西郊乡小屯村为中心，横跨洹河（今安阳河，注入卫河），东西长约6公里，南北宽约4公里，由殷墟王陵遗址与殷墟宫殿宗庙遗址、洹北商城遗址等共同组成。公元前14世纪，商汤的第九代孙盘庚即位后，把都城从奄（今山东曲阜）迁到殷（今河南安阳），直至帝辛纣灭亡的273年间，殷地一直是商朝后期的统治中心，因此商朝也称殷朝。周武王伐纣灭殷后，从这里迁走大量殷民，商都逐渐荒芜，成为一片废墟，故名殷墟。1899年，甲骨文被发现，后经有关学者察访，弄清了甲骨文的真实出土地点，即今安阳小屯村。1928年，在前中央研究院蔡元培院长领导下正式开始考古发掘。\n殷墟是考古学和史学研究的一块重要基石。见于《史记·殷本纪》的商王朝正是因为有了殷墟才成为信史。殷墟是中国最早由中国学术机构自行组织的科学发掘地点，因此又被认为是中国考古学的摇篮。\n1961年3月，殷墟被列为中国第一批全国重点文物保护单位。2006年7月13日，在联合国教科文组织第30届世界遗产大会上被列入《世界遗产名录》。",
+  "lat": 36.12222222,
+  "lon": 114.325,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Exterior%2C_Yinxu_Museum_20241002-B.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "殷墟",
+   "lat": 36.1395296,
+   "lon": 114.3027921,
+   "type": "historic/ruins",
+   "name": "殷墟王陵遗址, 邺城大道, 北蒙街道, 丰安村, 西郊乡, 殷都区, 安阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/503149933"
+  },
+  {
+   "q": "殷墟",
+   "lat": 34.0585055,
+   "lon": 117.5557277,
+   "type": "aeroway/aerodrome",
+   "name": "徐州观音国际机场, 圆通大道, 睢宁县, 徐州市, 江苏省, 221000, 中国",
+   "url": "https://www.openstreetmap.org/way/320472307"
+  },
+  {
+   "q": "殷墟",
+   "lat": 35.1683721,
+   "lon": 135.3867791,
+   "type": "highway/secondary",
+   "name": "桧山須知線, 豊田, 京丹波町, 船井郡, 京都府, 622-0311, 日本",
+   "url": "https://www.openstreetmap.org/way/788396257"
+  },
+  {
+   "q": "Yinxu China",
+   "lat": 36.1213837,
+   "lon": 114.3199989,
+   "type": "amenity/theatre",
+   "name": "再现·大邑商演出, 安钢大道, 铁西路街道, 北流寺村, 西郊乡, 殷都区, 安阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/4934862363"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q464904",
+ "coordSources": [
+  "wikidata:Q464904 (36.12250,114.31861)",
+  "zh.wikipedia:殷墟 (36.12222,114.32500)"
+ ]
+}

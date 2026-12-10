@@ -1,0 +1,24 @@
+{
+ "id": "xy-nanwanhu",
+ "name": "南湾湖",
+ "en": "Nanwan Lake",
+ "city": "信阳市",
+ "county": "浉河区",
+ "manifest": [
+  32.046,
+  114.052
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "南湾湖",
+   "lat": 22.1863375,
+   "lon": 113.5420811,
+   "type": "water/lake",
+   "name": "南灣湖, 大堂區, 澳門, 中国",
+   "url": "https://www.openstreetmap.org/relation/7588101"
+  }
+ ]
+}

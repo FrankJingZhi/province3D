@@ -1,0 +1,69 @@
+{
+ "id": "ly-laojunshan",
+ "name": "老君山",
+ "en": "Laojun Mountain",
+ "city": "洛阳市",
+ "county": "栾川县",
+ "manifest": [
+  33.728,
+  111.644
+ ],
+ "entity": {
+  "qid": "Q17003951",
+  "label": "老君山",
+  "itemLabel": "老君山",
+  "lat": 33.7205,
+  "lon": 111.6437,
+  "cat": "Laojun Mountain (Luoyang)",
+  "img": "Điện Linh Quan, núi Lão Quân.jpg",
+  "zh": "老君山",
+  "en": "Mount_Laojun_(Henan)"
+ },
+ "entityDistKm": 0.83,
+ "wiki": {
+  "title": "老君山",
+  "intro": "老君山，位于中国河南省栾川县城东3公里处，为八百里伏牛山主峰，原名景室山，唐代因为相传老子曾到此归隐修炼而易名为老君山，主峰玉皇顶海拔2200米，山上的老君庙始建于北魏 （386年2月20日－535年2月3日）。2012年1月9日被中华人民共和国国家旅游局授予国家5A级旅游景区称号。\n北魏至今，老君山从山门七里坪入口处起，太清宫、十方院、灵官殿、淋醋殿、牧羊圈、救苦殿、传经楼、观音殿、三清殿、老君庙等宙宇16处之多。因历代损毁现存6处，以顶峰老君庙最为壮观，在中原众多庙宇中屈指可数。",
+  "lat": 33.7205,
+  "lon": 111.6437,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/a/a1/%E6%B2%B3%E5%8D%97_%E8%80%81%E5%90%9B%E5%B1%B1_%E6%A0%88%E9%81%93_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "老君山",
+   "lat": 33.7203116,
+   "lon": 111.6435341,
+   "type": "natural/peak",
+   "name": "老君山, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/6757700795"
+  },
+  {
+   "q": "老君山",
+   "lat": 40.3370792,
+   "lon": 115.5111306,
+   "type": "natural/peak",
+   "name": "老君山, 张家口市, 河北省, 075499, 中国",
+   "url": "https://www.openstreetmap.org/node/3771494257"
+  },
+  {
+   "q": "老君山",
+   "lat": 26.8118513,
+   "lon": 101.3457891,
+   "type": "natural/peak",
+   "name": "老君山, 丽江市, 云南省, 中国",
+   "url": "https://www.openstreetmap.org/node/9244947595"
+  },
+  {
+   "q": "Laojun Mountain China",
+   "lat": 33.7203116,
+   "lon": 111.6435341,
+   "type": "natural/peak",
+   "name": "老君山, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/6757700795"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q17003951",
+ "coordSources": [
+  "wikidata:Q17003951 (33.72050,111.64370)",
+  "zh.wikipedia:老君山 (33.72050,111.64370)"
+ ]
+}

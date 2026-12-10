@@ -1,0 +1,89 @@
+[
+ {
+  "file": "data/photos/zk-taiqinggong_1.jpg",
+  "caption": "Proto-Porcelain Zun with Big Mouth. Western ",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260520_Proto-Porcelain_Zun_with_Big_Mouth.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20260520 Proto-Porcelain Zun with Big Mouth.jpg",
+  "date": "2026-05-20 2",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Taiqing"
+   ],
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.72,
+   "metrics": {
+    "edge": 0.0222,
+    "flat": 0.002,
+    "entropy": 3.05,
+    "bright": 121.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/zk-taiqinggong_2.jpg",
+  "caption": "Bronze Gui-Shaped Gong with Inscriptions of ",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260520_Bronze_Gui-Shaped_Gong_with_Inscriptions_of_Chang_Zi_Kou.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20260520 Bronze Gui-Shaped Gong with Inscriptions of Chang Zi Kou.jpg",
+  "date": "2026-05-20 2",
+  "width": 500,
+  "height": 333,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Taiqing"
+   ],
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.57,
+   "metrics": {
+    "edge": 0.0278,
+    "flat": 0.379,
+    "entropy": 2.08,
+    "bright": 71.2
+   }
+  }
+ },
+ {
+  "file": "data/photos/zk-taiqinggong_3.jpg",
+  "caption": "Bronze Rectangular Gong with Animal-Mask Mot",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260520_Bronze_Rectangular_Gong_with_Animal-Mask_Motif.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20260520 Bronze Rectangular Gong with Animal-Mask Motif.jpg",
+  "date": "2026-05-20 2",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Taiqing"
+   ],
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.55,
+   "metrics": {
+    "edge": 0.0254,
+    "flat": 0.383,
+    "entropy": 2.05,
+    "bright": 70.9
+   }
+  }
+ }
+]

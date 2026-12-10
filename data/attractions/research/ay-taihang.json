@@ -1,0 +1,32 @@
+{
+ "id": "ay-taihang",
+ "name": "太行大峡谷",
+ "en": "Taihang Grand Canyon",
+ "city": "安阳市",
+ "county": "林州市",
+ "manifest": [
+  36.203,
+  113.806
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "太行大峡谷",
+   "lat": 36.1491744,
+   "lon": 113.8814618,
+   "type": "highway/motorway_junction",
+   "name": "太行大峡谷, 安长高速, 林州市, 安阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/6994090421"
+  },
+  {
+   "q": "Taihang Grand Canyon China",
+   "lat": 36.0923015,
+   "lon": 113.1895337,
+   "type": "amenity/bus_station",
+   "name": "Huguan bus station (bus to Taihang Grand Canyon), 乌海线, 壶关县, 长治市, 山西省, 中国",
+   "url": "https://www.openstreetmap.org/node/13941659801"
+  }
+ ]
+}

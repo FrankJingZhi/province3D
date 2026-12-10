@@ -1,0 +1,53 @@
+{
+ "id": "kf-tieita",
+ "name": "铁塔公园",
+ "en": "Iron Pagoda",
+ "city": "开封市",
+ "county": "顺河回族区",
+ "manifest": [
+  34.816,
+  114.362
+ ],
+ "entity": {
+  "qid": "Q1561904",
+  "label": "Iron Pagoda",
+  "itemLabel": "开宝寺琉璃塔",
+  "lat": 34.81666667,
+  "lon": 114.36488889,
+  "cat": "Iron Pagoda",
+  "img": "20250622 Iron Pagoda Park 07.jpg",
+  "zh": "开宝寺琉璃塔",
+  "en": "Iron_Pagoda"
+ },
+ "entityDistKm": 0.27,
+ "wiki": {
+  "title": "开宝寺琉璃塔",
+  "intro": "开宝寺琉璃塔，又称祐国寺塔，是位于中国河南省开封市的塔，因通体红褐色琉璃，又得名铁塔，是中国保存至今最早、最高的一座琉璃砖塔。该塔所在的佑国寺则已不复存在。",
+  "lat": 34.81666667,
+  "lon": 114.36488889,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/8/8a/20250622_Iron_Pagoda_Park_07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "铁塔公园",
+   "lat": 34.81645,
+   "lon": 114.3628361,
+   "type": "leisure/park",
+   "name": "铁塔公园, 铁塔街道, 顺河回族区, 龙亭区, 开封市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/9905146"
+  },
+  {
+   "q": "Iron Pagoda China",
+   "lat": 34.8166321,
+   "lon": 114.3648677,
+   "type": "man_made/tower",
+   "name": "铁塔, 塔云路, 铁塔街道, 顺河回族区, 开封市, 河南省, 475001, 中国",
+   "url": "https://www.openstreetmap.org/way/455884241"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q1561904",
+ "coordSources": [
+  "wikidata:Q1561904 (34.81667,114.36489)",
+  "zh.wikipedia:开宝寺琉璃塔 (34.81667,114.36489)"
+ ]
+}

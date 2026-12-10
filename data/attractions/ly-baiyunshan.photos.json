@@ -1,0 +1,87 @@
+[
+ {
+  "file": "data/photos/ly-baiyunshan_1.jpg",
+  "caption": "Baiyun montain,luoyang",
+  "author": "Lypeter",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baiyun_montain,luoyang3.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Baiyun montain,luoyang3.jpg",
+  "date": "2012-07-21",
+  "width": 1040,
+  "height": 593,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Baiyun Mountain, Luoyang (depth 0)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "nameInMeta": "category",
+   "keywords": [
+    "Baiyun"
+   ],
+   "ownLoc": true,
+   "photoLikeness": 0.64,
+   "metrics": {
+    "edge": 0.0166,
+    "flat": 0.041,
+    "entropy": 2.63,
+    "bright": 126.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-baiyunshan_2.jpg",
+  "caption": "​莫干山白云山馆",
+  "author": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%8E%AB%E5%B9%B2%E5%B1%B1%E7%99%BD%E4%BA%91%E5%B1%B1%E9%A6%86,_2026-05-09_02.jpg",
+  "source": "Wikimedia Commons",
+  "title": "莫干山白云山馆, 2026-05-09 02.jpg",
+  "date": "2026-05-09 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "camera": "NIKON CORPORATION NIKON D750",
+   "photoLikeness": 0.97,
+   "metrics": {
+    "edge": 0.0947,
+    "flat": 0.01,
+    "entropy": 3.65,
+    "bright": 117.3
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-baiyunshan_3.jpg",
+  "caption": "Entrance to Baiyun Mountain Park in Lishui, ",
+  "author": "Lishuilynn",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baiyun_Mountain_Park.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Baiyun Mountain Park.jpg",
+  "date": "2017-10-06 0",
+  "width": 760,
+  "height": 1142,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Baiyun"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 1100D",
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0889,
+    "flat": 0.001,
+    "entropy": 3.16,
+    "bright": 123.2
+   }
+  }
+ }
+]

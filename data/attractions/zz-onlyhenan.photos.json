@@ -1,0 +1,62 @@
+[
+ {
+  "file": "data/photos/zz-onlyhenan_1.jpg",
+  "caption": "Only Henan",
+  "author": "白诗棋",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8F%AA%E6%9C%89%E6%B2%B3%E5%8D%97%E6%88%8F%E5%89%A7%E5%BD%B1%E5%9F%8E.jpg",
+  "source": "Wikimedia Commons",
+  "title": "只有河南戏剧影城.jpg",
+  "date": "2024-07-05 1",
+  "width": 1040,
+  "height": 913,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 5.06,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "只有河南",
+    "Only"
+   ],
+   "camera": "Apple iPhone 15 Pro Max",
+   "ownLoc": true,
+   "photoLikeness": 0.71,
+   "metrics": {
+    "edge": 0.0319,
+    "flat": 0.201,
+    "entropy": 2.79,
+    "bright": 171.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-onlyhenan_2.jpg",
+  "caption": "Only henan",
+  "author": "白诗棋",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8F%AA%E6%9C%89%E6%B2%B3%E5%8D%97%E6%A5%BC%E5%8F%B0.jpg",
+  "source": "Wikimedia Commons",
+  "title": "只有河南楼台.jpg",
+  "date": "2025-11-20 1",
+  "width": 760,
+  "height": 1178,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "只有河南",
+    "Only"
+   ],
+   "ownLoc": true,
+   "photoLikeness": 0.57,
+   "metrics": {
+    "edge": 0.0279,
+    "flat": 0.485,
+    "entropy": 2.92,
+    "bright": 101.9
+   }
+  }
+ }
+]

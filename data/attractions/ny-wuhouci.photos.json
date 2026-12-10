@@ -1,0 +1,66 @@
+[
+ {
+  "file": "data/photos/ny-wuhouci_1.jpg",
+  "caption": "Supposed site in Nanyang, Henan Province, wh",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolong_Hill_-_10265781503.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Wolong Hill - 10265781503.jpg",
+  "date": "2010-06-15 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Wolong Gang (depth 0)",
+   "geoKm": 0.81,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Wolong"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0723,
+    "flat": 0.026,
+    "entropy": 3.39,
+    "bright": 103.1
+   }
+  }
+ },
+ {
+  "file": "data/photos/ny-wuhouci_2.jpg",
+  "caption": "Supposed site in Nanyang, Henan Province, wh",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wolong_Hill_-_10265677374.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Wolong Hill - 10265677374.jpg",
+  "date": "2010-06-15 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Temple of Marquis Wu, Nanyang (depth 1)",
+   "geoKm": 0.81,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Wolong"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.92,
+   "metrics": {
+    "edge": 0.0709,
+    "flat": 0.042,
+    "entropy": 2.8,
+    "bright": 94.4
+   }
+  }
+ }
+]

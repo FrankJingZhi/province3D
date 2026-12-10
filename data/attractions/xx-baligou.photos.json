@@ -1,0 +1,28 @@
+[
+ {
+  "file": "data/photos/xx-baligou_1.jpg",
+  "caption": "The village with close proximity to metro...",
+  "author": "N509FZ",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alley_in_Kangjiagou_(20170323134041).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Alley in Kangjiagou (20170323134041).jpg",
+  "date": "2017-03-23 1",
+  "width": 1040,
+  "height": 726,
+  "evidenceWeak": true,
+  "evidence": {
+   "scenic": true,
+   "wrongPlace": true,
+   "camera": "Apple iPhone 6",
+   "photoLikeness": 0.91,
+   "metrics": {
+    "edge": 0.0518,
+    "flat": 0.007,
+    "entropy": 2.36,
+    "bright": 80.2
+   }
+  }
+ }
+]

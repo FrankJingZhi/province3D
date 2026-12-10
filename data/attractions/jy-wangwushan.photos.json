@@ -1,0 +1,63 @@
+[
+ {
+  "file": "data/photos/jy-wangwushan_1.jpg",
+  "caption": "Wangwu Mountain, Jiyuan",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260730_Wangwu_Mountain.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20260730 Wangwu Mountain.jpg",
+  "date": "2026-07-30 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Wangwu Mountain (depth 0)",
+   "geoKm": 2.29,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Wangwu"
+   ],
+   "scenic": true,
+   "ownLoc": true,
+   "photoLikeness": 0.86,
+   "metrics": {
+    "edge": 0.0559,
+    "flat": 0.172,
+    "entropy": 2.75,
+    "bright": 164.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/jy-wangwushan_2.jpg",
+  "caption": "Henan Province. Complete indexed photo colle",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jiyuan_Shan-_1000_Years_Old_Gingko_Tree_01.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Jiyuan Shan- 1000 Years Old Gingko Tree 01.jpg",
+  "date": "2007-03-31 1",
+  "width": 760,
+  "height": 570,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Wangwu Mountain (depth 0)",
+   "nameInMeta": "category",
+   "keywords": [
+    "Wangwu"
+   ],
+   "camera": "NIKON E5400",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0596,
+    "flat": 0.004,
+    "entropy": 3.07,
+    "bright": 140.9
+   }
+  }
+ }
+]

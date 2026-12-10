@@ -1,0 +1,52 @@
+{
+ "id": "kf-daxiangguo",
+ "name": "大相国寺·鼓楼夜市",
+ "en": "Daxiangguo Temple",
+ "city": "开封市",
+ "county": "鼓楼区",
+ "manifest": [
+  34.7972,
+  114.351
+ ],
+ "entity": {
+  "qid": "Q1178995",
+  "label": "Daxiangguo Temple",
+  "itemLabel": "大相国寺",
+  "lat": 34.79277778,
+  "lon": 114.34888889,
+  "cat": "Daxiangguo Temple",
+  "img": "20250622 Xiangguo Temple 07.jpg",
+  "zh": "大相国寺",
+  "en": "Daxiangguo_Temple"
+ },
+ "entityDistKm": 0.53,
+ "wiki": {
+  "title": "大相国寺",
+  "intro": "大相国寺位于中华人民共和国河南省开封市鼓楼区，是中国汉传佛教十大名寺之一。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/3/3e/20250622_Xiangguo_Temple_07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "大相国寺",
+   "lat": 34.7926549,
+   "lon": 114.3487844,
+   "type": "amenity/place_of_worship",
+   "name": "大相国寺, 36, 自由路, 相国寺街道, 鼓楼区, 顺河回族区, 开封市, 河南省, 475001, 中国",
+   "url": "https://www.openstreetmap.org/way/712582306"
+  },
+  {
+   "q": "Daxiangguo Temple China",
+   "lat": 34.7926549,
+   "lon": 114.3487844,
+   "type": "amenity/place_of_worship",
+   "name": "大相国寺, 36, 自由路, 相国寺街道, 鼓楼区, 顺河回族区, 开封市, 河南省, 475001, 中国",
+   "url": "https://www.openstreetmap.org/way/712582306"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q1178995",
+ "coordSources": [
+  "wikidata:Q1178995 (34.79278,114.34889)"
+ ]
+}

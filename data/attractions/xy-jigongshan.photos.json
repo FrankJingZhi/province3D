@@ -1,0 +1,98 @@
+[
+ {
+  "file": "data/photos/xy-jigongshan_1.jpg",
+  "caption": "Near Xinyang, Henan Province. HQ of Jiang Ji",
+  "author": "Gary Lee Todd, Ph.D.",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jigongshan_(Rooster_Mountain)_-_10323697814.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Jigongshan (Rooster Mountain) - 10323697814.jpg",
+  "date": "2010-04-18 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Mount Jigong, Henan (depth 0)",
+   "geoKm": 1.32,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Jigong"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.93,
+   "metrics": {
+    "edge": 0.0632,
+    "flat": 0.001,
+    "entropy": 2.84,
+    "bright": 123.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/xy-jigongshan_2.jpg",
+  "caption": "Near Xinyang, Henan Province. HQ of Jiang Ji",
+  "author": "Gary Lee Todd, Ph.D.",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jigongshan_(Rooster_Mountain).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Jigongshan (Rooster Mountain).jpg",
+  "date": "2010-04-18 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Mount Jigong, Henan (depth 0)",
+   "geoKm": 1.32,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Jigong"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.86,
+   "metrics": {
+    "edge": 0.0402,
+    "flat": 0.004,
+    "entropy": 2.89,
+    "bright": 129.3
+   }
+  }
+ },
+ {
+  "file": "data/photos/xy-jigongshan_3.jpg",
+  "caption": "Near Xinyang, Henan Province. HQ of Jiang Ji",
+  "author": "Gary Lee Todd, Ph.D.",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jigongshan_(Rooster_Mountain)_-_10323710425.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Jigongshan (Rooster Mountain) - 10323710425.jpg",
+  "date": "2010-04-18 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Mount Jigong, Henan (depth 0)",
+   "geoKm": 1.32,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Jigong"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.8,
+   "metrics": {
+    "edge": 0.0343,
+    "flat": 0.002,
+    "entropy": 2.59,
+    "bright": 117.1
+   }
+  }
+ }
+]

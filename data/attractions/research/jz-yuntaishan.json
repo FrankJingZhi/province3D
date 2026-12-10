@@ -1,0 +1,68 @@
+{
+ "id": "jz-yuntaishan",
+ "name": "云台山",
+ "en": "Yuntai Mountain",
+ "city": "焦作市",
+ "county": "修武县",
+ "manifest": [
+  35.432,
+  113.368
+ ],
+ "entity": {
+  "qid": "Q8061385",
+  "label": "云台山",
+  "itemLabel": "云台山",
+  "lat": 35.4326,
+  "lon": 113.356,
+  "cat": "Yuntai Mountain, Henan",
+  "img": "Yuntai montain (2).jpg",
+  "zh": "云台山",
+  "en": "Yuntai_Mountain_(Henan)"
+ },
+ "entityDistKm": 1.09,
+ "wiki": {
+  "title": "云台山",
+  "intro": "云台山，古称“覆釜山”，位于河南省焦作市修武县境内。因山脉高峻，山间常年云雾缭绕，故名云台山，云台山属太行山系。云台山是一个集中国国家重点风景名胜区、国家5A级景区、国家地质公园、国家森林公园、国家水利风景区和国家猕猴自然保护区于一体的风景名胜区，景区面积达190平方公里。云台山景区又以独具特色的“北方岩溶地貌”而被联合国教科文组织列入首批世界地质公园名录。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2009_Yuntai_Shan_19.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "云台山",
+   "lat": 26.1501484,
+   "lon": 119.9234513,
+   "type": "natural/peak",
+   "name": "雲台山, 南竿鄉, 連江縣, 209005, 臺灣",
+   "url": "https://www.openstreetmap.org/node/3947428325"
+  },
+  {
+   "q": "云台山",
+   "lat": 31.7397397,
+   "lon": 118.7186941,
+   "type": "natural/peak",
+   "name": "云台山, 南京市, 江苏省, 中国",
+   "url": "https://www.openstreetmap.org/node/8199134173"
+  },
+  {
+   "q": "云台山",
+   "lat": 32.2157463,
+   "lon": 119.425555,
+   "type": "natural/peak",
+   "name": "云台山, 镇江市, 江苏省, 212002, 中国",
+   "url": "https://www.openstreetmap.org/node/3181117218"
+  },
+  {
+   "q": "Yuntai Mountain China",
+   "lat": 27.1165997,
+   "lon": 108.1070641,
+   "type": "tourism/attraction",
+   "name": "云台山, X820, 白垛乡, 施秉县, 黔东南苗族侗族自治州, 贵州省, 中国",
+   "url": "https://www.openstreetmap.org/way/1030601521"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q8061385",
+ "coordSources": [
+  "wikidata:Q8061385 (35.43260,113.35600)"
+ ]
+}

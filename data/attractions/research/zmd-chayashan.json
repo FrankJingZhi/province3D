@@ -1,0 +1,44 @@
+{
+ "id": "zmd-chayashan",
+ "name": "嵖岈山",
+ "en": "Chaya Mountain",
+ "city": "驻马店市",
+ "county": "遂平县",
+ "manifest": [
+  33.155,
+  113.72
+ ],
+ "entity": {
+  "qid": "Q11054492",
+  "label": "嵖岈山",
+  "itemLabel": "嵖岈山",
+  "lat": 33.134166666,
+  "lon": 113.728333333,
+  "cat": "Chaya mountain in Henan",
+  "img": "Chaya Shan 06.jpg",
+  "zh": "嵖岈山",
+  "en": "Mount_Chaya"
+ },
+ "entityDistKm": 2.44,
+ "wiki": {
+  "title": "嵖岈山",
+  "intro": "嵖岈山位于河南省驻马店市遂平县境内，于伏牛山东缘余脉，因山势嵯峨、怪石林立而得名，又名石猴仙山、嵯峨山，玲珑山， 素有“天下第一奇山”、“中原盆景”和“北方石林”之美称，总面积约148平方公里，主景区面积约50平方公里，1987年被河南省确定为首批省级风景名胜区。因犬牙交错而得名，享有\"中州盆景\"之美誉。嵖岈山系伏牛山余脉，山势峰峨，奇石遍地，朝则薄雾缭绕，暮则斜阳凝紫，雨来泼墨，烟散笼纱。明代文人墨客曾赞美嵖岈山“峰峰有奇石，石石挟仙气”。后被评为中国国家级地质公园、中国国家5A级旅游景区。世界地质公园、国家森林公园，外号中华盆景、石猴仙山，是《西游记》续集主要外景地。\n嵖岈山景区交通便利，南面驻马店市驿城区，北靠漯河市。从河南省会郑州市到嵖岈山不过一百八十公里。几条纵穿遂平县主干道有京珠高速、京广铁路、107国道。便利的交通对嵖岈山的开发起到了决定性的作用。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/0/03/Chaya_Shan_21.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "嵖岈山",
+   "lat": 33.2076,
+   "lon": 113.74,
+   "type": "place/town",
+   "name": "嵖岈山镇, 驻马店市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/6793306240"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q11054492",
+ "coordSources": [
+  "wikidata:Q11054492 (33.13417,113.72833)"
+ ]
+}

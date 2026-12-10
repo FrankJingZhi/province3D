@@ -1,0 +1,65 @@
+[
+ {
+  "file": "data/photos/pds-yaoshan_1.jpg",
+  "caption": "Giant Buddha in Central Plains, Henan",
+  "author": "Nyx Ning",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spring_Temple_Buddha_1.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Spring Temple Buddha 1.jpg",
+  "date": "Taken on 12 ",
+  "width": 1040,
+  "height": 1226,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Spring Temple Buddha (depth 0)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "keywords": [
+    "Buddha"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon PowerShot G1 X",
+   "ownLoc": true,
+   "photoLikeness": 0.6,
+   "metrics": {
+    "edge": 0.0274,
+    "flat": 0.404,
+    "entropy": 2.94,
+    "bright": 137.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/pds-yaoshan_2.jpg",
+  "caption": "Largest statue in world, Pingdingshan, Henan",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spring_Temple_Buddha_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Spring Temple Buddha 03.jpg",
+  "date": "2015-03-28 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Spring Temple Buddha (depth 0)",
+   "geoKm": 8.06,
+   "keywords": [
+    "Buddha"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.84,
+   "metrics": {
+    "edge": 0.054,
+    "flat": 0.194,
+    "entropy": 2.55,
+    "bright": 141.4
+   }
+  }
+ }
+]

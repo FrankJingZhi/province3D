@@ -1,0 +1,32 @@
+{
+ "id": "lh-shalihe",
+ "name": "沙澧河·许慎文化园",
+ "en": "Shali River",
+ "city": "漯河市",
+ "county": "源汇区",
+ "manifest": [
+  33.587,
+  114.016
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "沙澧河",
+   "lat": 10.7259927,
+   "lon": 16.2252939,
+   "type": "waterway/river",
+   "name": "沙里河, 乍得 / 查德",
+   "url": "https://www.openstreetmap.org/relation/2631912"
+  },
+  {
+   "q": "沙澧河",
+   "lat": 43.2999782,
+   "lon": 116.83254,
+   "type": "place/hamlet",
+   "name": "沙里河, 达日罕乌拉苏木, 克什克腾旗 ᠬᠡᠰᠢᠭᠲᠡᠨ ᠬᠣᠰᠢᠭᠤ, 赤峰市, 内蒙古自治区, 中国",
+   "url": "https://www.openstreetmap.org/node/8421928038"
+  }
+ ]
+}

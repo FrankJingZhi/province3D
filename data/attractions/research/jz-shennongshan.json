@@ -1,0 +1,52 @@
+{
+ "id": "jz-shennongshan",
+ "name": "神农山",
+ "en": "Shennong Mountain",
+ "city": "焦作市",
+ "county": "沁阳市",
+ "manifest": [
+  35.223,
+  112.797
+ ],
+ "entity": {
+  "qid": "Q15932979",
+  "label": "Shennong Mountain",
+  "itemLabel": "神农山",
+  "lat": 35.20691944,
+  "lon": 112.81848333,
+  "cat": "",
+  "img": "",
+  "zh": "神农山",
+  "en": "Shennong_Mountain"
+ },
+ "entityDistKm": 2.65,
+ "wiki": {
+  "title": "神农山",
+  "intro": "神农山位于中华人民共和国河南省沁阳市境内，据传说，神农山在古代是炎帝部落活动很频繁的地方，神农氏曾在这里设坛祭天，神农山也因此而得名。面积约为96平方公里，内有8大景区136个景点，有九山两河二十八峰。目前，神农山是国家5级旅游区、世界地质公园、国家级风景名胜区、国家猕猴自然保护区、世界自然基金组织A级优先保护区和中国摄影家协会创作基地。",
+  "lat": null,
+  "lon": null,
+  "leadImage": ""
+ },
+ "osm": [
+  {
+   "q": "神农山",
+   "lat": 23.2858061,
+   "lon": 120.522389,
+   "type": "natural/peak",
+   "name": "神農山, 大埔鄉, 嘉義縣, 607, 臺灣",
+   "url": "https://www.openstreetmap.org/node/11958735665"
+  },
+  {
+   "q": "Shennong Mountain China",
+   "lat": 31.4399826,
+   "lon": 110.3072111,
+   "type": "natural/peak",
+   "name": "神农顶, 神农架林区, 湖北省, 中国",
+   "url": "https://www.openstreetmap.org/node/5333328928"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q15932979",
+ "coordSources": [
+  "wikidata:Q15932979 (35.20692,112.81848)"
+ ]
+}

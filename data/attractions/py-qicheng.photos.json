@@ -1,0 +1,31 @@
+[
+ {
+  "file": "data/photos/py-qicheng_1.jpg",
+  "caption": "​戚城 石碑",
+  "author": "Vitsuha",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%88%9A%E5%9F%8E_%E7%9F%B3%E7%A2%91.jpg",
+  "source": "Wikimedia Commons",
+  "title": "戚城 石碑.jpg",
+  "date": "2024-12-10 1",
+  "width": 1040,
+  "height": 780,
+  "evidenceWeak": false,
+  "evidence": {
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "geoKm": 4.27,
+   "subject": "people/objects",
+   "camera": "HONOR REA-AN00",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.1166,
+    "flat": 0.0,
+    "entropy": 2.97,
+    "bright": 105.8
+   }
+  }
+ }
+]

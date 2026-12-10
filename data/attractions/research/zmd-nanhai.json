@@ -1,0 +1,24 @@
+{
+ "id": "zmd-nanhai",
+ "name": "南海禅寺",
+ "en": "Nanhai Zen Temple",
+ "city": "驻马店市",
+ "county": "汝南县",
+ "manifest": [
+  33.005,
+  114.359
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "南海禅寺",
+   "lat": 32.9947699,
+   "lon": 114.361276,
+   "type": "tourism/attraction",
+   "name": "南海禅寺, 南海大道, 汝宁街道, 汝南县, 驻马店市, 河南省, 463300, 中国",
+   "url": "https://www.openstreetmap.org/node/11304606289"
+  }
+ ]
+}

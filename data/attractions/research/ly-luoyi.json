@@ -1,0 +1,48 @@
+{
+ "id": "ly-luoyi",
+ "name": "洛邑古城",
+ "en": "Luoyi Ancient City",
+ "city": "洛阳市",
+ "county": "老城区",
+ "manifest": [
+  34.675,
+  112.458
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "洛邑古城",
+   "lat": 34.6852648,
+   "lon": 112.4758021,
+   "type": "railway/station",
+   "name": "洛邑古城, 中州东路, 鼓楼社区, 丽景门街道, 老城区, 洛阳市, 河南省, 471099, 中国",
+   "url": "https://www.openstreetmap.org/node/8988340168"
+  },
+  {
+   "q": "洛邑古城",
+   "lat": 34.6821347,
+   "lon": 112.4784784,
+   "type": "tourism/attraction",
+   "name": "洛邑古城, 柳林街, 东城门社区, 丽景门街道, 老城区, 洛阳市, 河南省, 471099, 中国",
+   "url": "https://www.openstreetmap.org/way/978377865"
+  },
+  {
+   "q": "洛邑古城",
+   "lat": 34.6853273,
+   "lon": 112.4758206,
+   "type": "railway/stop",
+   "name": "洛邑古城, 中州东路, 北大街社区, 建安门街道, 老城区, 洛阳市, 河南省, 471099, 中国",
+   "url": "https://www.openstreetmap.org/node/8976618159"
+  },
+  {
+   "q": "Luoyi Ancient City China",
+   "lat": 34.6821347,
+   "lon": 112.4784784,
+   "type": "tourism/attraction",
+   "name": "洛邑古城, 柳林街, 东城门社区, 丽景门街道, 老城区, 洛阳市, 河南省, 471099, 中国",
+   "url": "https://www.openstreetmap.org/way/978377865"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "hb-xunxian",
+ "name": "浚县古城·大伾山",
+ "en": "Xunxian Ancient Town",
+ "city": "鹤壁市",
+ "county": "浚县",
+ "manifest": [
+  35.674,
+  114.548
+ ],
+ "entity": {
+  "qid": "Q111429871",
+  "label": "大伾山",
+  "itemLabel": "大伾山",
+  "lat": 35.663345909,
+  "lon": 114.552127919,
+  "cat": "",
+  "img": "",
+  "zh": "",
+  "en": ""
+ },
+ "entityDistKm": 1.24,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "浚县古城",
+   "lat": 26.8806477,
+   "lon": 100.2245593,
+   "type": "boundary/administrative",
+   "name": "古城区, 丽江市, 云南省, 674100, 中国",
+   "url": "https://www.openstreetmap.org/relation/2729824"
+  },
+  {
+   "q": "浚县古城",
+   "lat": 32.1484943,
+   "lon": 117.8192544,
+   "type": "boundary/administrative",
+   "name": "古城镇, 肥东县, 合肥市, 安徽省, 231600, 中国",
+   "url": "https://www.openstreetmap.org/relation/7425050"
+  },
+  {
+   "q": "浚县古城",
+   "lat": 26.4139866,
+   "lon": 103.3015008,
+   "type": "place/town",
+   "name": "古城街道, 会泽县, 曲靖市, 云南省, 中国",
+   "url": "https://www.openstreetmap.org/node/6981224651"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q111429871",
+ "coordSources": [
+  "wikidata:Q111429871 (35.66335,114.55213)"
+ ]
+}

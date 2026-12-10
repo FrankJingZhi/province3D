@@ -1,0 +1,95 @@
+[
+ {
+  "file": "data/photos/ly-xiaolangdi_1.jpg",
+  "caption": "Yellow River, in west of Henan Province. Com",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiaolangdi_Dam_Scenic_Area_-_10323825914.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Xiaolangdi Dam Scenic Area - 10323825914.jpg",
+  "date": "2011-09-17 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 1.54,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Xiaolangdi"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.59,
+   "metrics": {
+    "edge": 0.0212,
+    "flat": 0.259,
+    "entropy": 2.52,
+    "bright": 131.3
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-xiaolangdi_2.jpg",
+  "caption": "Yellow River, in west of Henan Province. Com",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiaolangdi_Dam_Scenic_Area_-_10324010263.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Xiaolangdi Dam Scenic Area - 10324010263.jpg",
+  "date": "2011-09-17 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 1.69,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Xiaolangdi"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.56,
+   "metrics": {
+    "edge": 0.0172,
+    "flat": 0.175,
+    "entropy": 1.98,
+    "bright": 131.6
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-xiaolangdi_3.jpg",
+  "caption": "Yellow River, in west of Henan Province. Com",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiaolangdi_Dam_Scenic_Area_-_10323856846.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Xiaolangdi Dam Scenic Area - 10323856846.jpg",
+  "date": "2011-09-17 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 1.54,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Xiaolangdi"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.53,
+   "metrics": {
+    "edge": 0.0244,
+    "flat": 0.408,
+    "entropy": 2.07,
+    "bright": 121.2
+   }
+  }
+ }
+]

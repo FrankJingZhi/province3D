@@ -1,0 +1,76 @@
+{
+ "id": "zk-taiqinggong",
+ "name": "老子故里·太清宫",
+ "en": "Taiqing Palace",
+ "city": "周口市",
+ "county": "鹿邑县",
+ "manifest": [
+  33.875,
+  115.246
+ ],
+ "entity": {
+  "qid": "Q1723643",
+  "label": "太清宫",
+  "itemLabel": "太清宫",
+  "lat": 36.13888889,
+  "lon": 120.67166667,
+  "cat": "",
+  "img": "Entrance - panoramio (14).jpg",
+  "zh": "太清宫_(青岛)",
+  "en": ""
+ },
+ "entityDistKm": 554.46,
+ "wiki": {
+  "title": "太清宫 (青岛)",
+  "intro": "太清宫，又名下清宫或下宫，位于山东省青岛市崂山区崂山南麓，是道教北七真随山派的祖庭。1983年，列入21座道教全国重点宫观之一。2013年，列入第七批全国重点文物保护单位崂山道教建筑群中的11座建筑之一。\n\n",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Entrance_-_panoramio_%2814%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "老子故里",
+   "lat": 43.1352045,
+   "lon": 121.1217277,
+   "type": "place/hamlet",
+   "name": "老宅甸子, 固日班花苏木, 奈曼旗, 通辽市, 内蒙古自治区, 中国",
+   "url": "https://www.openstreetmap.org/node/8354090815"
+  },
+  {
+   "q": "老子故里",
+   "lat": 46.5435123,
+   "lon": 123.7679012,
+   "type": "place/hamlet",
+   "name": "老局子屯, 胜利蒙古族乡, 泰来县, 齐齐哈尔市, 黑龙江省, 161000, 中国",
+   "url": "https://www.openstreetmap.org/node/9354483528"
+  },
+  {
+   "q": "老子故里",
+   "lat": 25.0287422,
+   "lon": 121.5410617,
+   "type": "shop/tea",
+   "name": "老吉子, 5, 瑞安街180巷, 龍圖里, 大安區, 東區商圈, 臺北市, 106, 臺灣",
+   "url": "https://www.openstreetmap.org/node/3722128694"
+  },
+  {
+   "q": "Taiqing Palace China",
+   "lat": 36.1402049,
+   "lon": 120.6718195,
+   "type": "amenity/place_of_worship",
+   "name": "太清宫, 太清游步道, 王哥庄街道, 崂山区, 青岛市, 山东省, 266100, 中国",
+   "url": "https://www.openstreetmap.org/way/483715788"
+  },
+  {
+   "q": "Taiqing Palace China",
+   "lat": 37.1573633,
+   "lon": 120.0287985,
+   "type": "amenity/place_of_worship",
+   "name": "太清宫, 颐和路, 文昌路街道, 莱州市, 烟台市, 山东省, 261400, 中国",
+   "url": "https://www.openstreetmap.org/way/1028901139"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q1723643",
+ "coordSources": [
+  "wikidata:Q1723643 (36.13889,120.67167)"
+ ]
+}

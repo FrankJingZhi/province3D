@@ -1,0 +1,95 @@
+[
+ {
+  "file": "data/photos/ly-luoyi_1.jpg",
+  "caption": "Luoyi Ancient City",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241215_Luoyi_Ancient_City.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20241215 Luoyi Ancient City.jpg",
+  "date": "2024-12-15 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 1.96,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Luoyi"
+   ],
+   "scenic": true,
+   "camera": "DJI FC3170",
+   "ownLoc": true,
+   "photoLikeness": 0.96,
+   "metrics": {
+    "edge": 0.1008,
+    "flat": 0.002,
+    "entropy": 3.31,
+    "bright": 104.6
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-luoyi_2.jpg",
+  "caption": "Tea house in Luoyi Ancient City",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230124_Tea_house_in_Luoyi_Ancient_City.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20230124 Tea house in Luoyi Ancient City.jpg",
+  "date": "2023-01-24 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 2.03,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Luoyi"
+   ],
+   "scenic": true,
+   "camera": "Apple iPhone 12 Pro",
+   "ownLoc": true,
+   "photoLikeness": 0.97,
+   "metrics": {
+    "edge": 0.0624,
+    "flat": 0.0,
+    "entropy": 3.52,
+    "bright": 109.0
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-luoyi_3.jpg",
+  "caption": "Luoyi Ancient City",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20230124_Luoyi_Ancient_City_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20230124 Luoyi Ancient City 03.jpg",
+  "date": "2023-01-24 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 2.06,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Luoyi"
+   ],
+   "scenic": true,
+   "camera": "Apple iPhone 12 Pro",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0701,
+    "flat": 0.024,
+    "entropy": 3.28,
+    "bright": 142.7
+   }
+  }
+ }
+]

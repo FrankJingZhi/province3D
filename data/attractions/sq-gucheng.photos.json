@@ -1,0 +1,96 @@
+[
+ {
+  "file": "data/photos/sq-gucheng_1.jpg",
+  "caption": "Historic City of Shangqiu",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20220726_Historic_City_of_Shangqiu_01.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20220726 Historic City of Shangqiu 01.jpg",
+  "date": "2022-07-26 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "geoKm": 1.79,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Shangqiu"
+   ],
+   "scenic": true,
+   "camera": "DJI FC3170",
+   "ownLoc": true,
+   "photoLikeness": 0.92,
+   "metrics": {
+    "edge": 0.0472,
+    "flat": 0.056,
+    "entropy": 3.39,
+    "bright": 150.1
+   }
+  }
+ },
+ {
+  "file": "data/photos/sq-gucheng_2.jpg",
+  "caption": "City walls date from Ming Dynasty. Henan Pro",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shangqiu-_Ancient_Catholic_Church_-_10286961834.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Shangqiu- Ancient Catholic Church - 10286961834.jpg",
+  "date": "2008-11-30 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.64,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Shangqiu"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.67,
+   "metrics": {
+    "edge": 0.033,
+    "flat": 0.384,
+    "entropy": 3.29,
+    "bright": 113.1
+   }
+  }
+ },
+ {
+  "file": "data/photos/sq-gucheng_3.jpg",
+  "caption": "​商丘古城牌坊",
+  "author": "Wangziyu9",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:ShangqiuGucheng-Paifang.jpg",
+  "source": "Wikimedia Commons",
+  "title": "ShangqiuGucheng-Paifang.jpg",
+  "date": "2017-07-20 1",
+  "width": 760,
+  "height": 570,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Shangqiu"
+   ],
+   "scenic": true,
+   "camera": "ZUK Z2 ZUK",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0627,
+    "flat": 0.044,
+    "entropy": 3.47,
+    "bright": 97.5
+   }
+  }
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "file": "data/photos/zmd-chayashan_1.jpg",
+  "caption": "Henan Province. Complete indexed photo colle",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaya_Shan_06.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Chaya Shan 06.jpg",
+  "date": "2007-09-22 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Chaya mountain in Henan (depth 0)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "nameInMeta": "category",
+   "keywords": [
+    "Chaya"
+   ],
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.61,
+   "metrics": {
+    "edge": 0.0254,
+    "flat": 0.28,
+    "entropy": 2.56,
+    "bright": 146.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/zmd-chayashan_2.jpg",
+  "caption": "Henan Province. Complete indexed photo colle",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaya_Shan_07.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Chaya Shan 07.jpg",
+  "date": "2007-09-22 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Chaya mountain in Henan (depth 0)",
+   "nameInMeta": "category",
+   "keywords": [
+    "Chaya"
+   ],
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.84,
+   "metrics": {
+    "edge": 0.0463,
+    "flat": 0.167,
+    "entropy": 2.77,
+    "bright": 135.6
+   }
+  }
+ },
+ {
+  "file": "data/photos/zmd-chayashan_3.jpg",
+  "caption": "Henan Province. Complete indexed photo colle",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chaya_Shan_04.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Chaya Shan 04.jpg",
+  "date": "2007-09-22 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Chaya mountain in Henan (depth 0)",
+   "nameInMeta": "category",
+   "keywords": [
+    "Chaya"
+   ],
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.77,
+   "metrics": {
+    "edge": 0.0337,
+    "flat": 0.096,
+    "entropy": 3.01,
+    "bright": 133.0
+   }
+  }
+ }
+]

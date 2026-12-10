@@ -1,0 +1,65 @@
+[
+ {
+  "file": "data/photos/ly-longmen_1.jpg",
+  "caption": "Luoyang is an industrial city in central Chi",
+  "author": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:27159-Luoyang_(49068468612).jpg",
+  "source": "Wikimedia Commons",
+  "title": "27159-Luoyang (49068468612).jpg",
+  "date": "2019-09-16 1",
+  "width": 1040,
+  "height": 681,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Longmen Grottoes (depth 0)",
+   "geoKm": 0.35,
+   "nameInMeta": "category",
+   "keywords": [
+    "Longmen"
+   ],
+   "scenic": true,
+   "camera": "NIKON CORPORATION NIKON Z 6",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0589,
+    "flat": 0.024,
+    "entropy": 3.27,
+    "bright": 131.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-longmen_2.jpg",
+  "caption": "Luoyang is an industrial city in central Chi",
+  "author": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:27427-Luoyang_(49067744628).jpg",
+  "source": "Wikimedia Commons",
+  "title": "27427-Luoyang (49067744628).jpg",
+  "date": "2019-09-16 1",
+  "width": 760,
+  "height": 477,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Fengxian Temple (depth 1)",
+   "geoKm": 0.4,
+   "keywords": [
+    "Fengxian"
+   ],
+   "scenic": true,
+   "camera": "NIKON CORPORATION NIKON Z 6",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0795,
+    "flat": 0.0,
+    "entropy": 3.09,
+    "bright": 93.1
+   }
+  }
+ }
+]

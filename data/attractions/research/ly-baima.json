@@ -1,0 +1,85 @@
+{
+ "id": "ly-baima",
+ "name": "白马寺",
+ "en": "White Horse Temple",
+ "city": "洛阳市",
+ "county": "瀍河回族区",
+ "manifest": [
+  34.721,
+  112.605
+ ],
+ "entity": {
+  "qid": "Q1264618",
+  "label": "白马寺",
+  "itemLabel": "白马寺",
+  "lat": 34.723888888,
+  "lon": 112.599722222,
+  "cat": "White Horse Temple",
+  "img": "27467-Luoyang (49085730123).jpg",
+  "zh": "白马寺",
+  "en": "White_Horse_Temple"
+ },
+ "entityDistKm": 0.58,
+ "wiki": {
+  "title": "白马寺",
+  "intro": "白马寺位于河南省洛阳老城以东21公里处，北依邙山，南临洛河，创建于东汉永平十一年（公元68年），是佛教传入中国后兴建的第一座寺院，白马寺建立之后，中国“僧院”便泛称为“寺”，白马寺也因此被认为是中国佛教的发源地，有中国佛教的“祖庭”和“释源”之称。寺内保存了大量元代夹纻干漆造像如三世佛、二天将、十八罗汉等，弥足珍贵。\n1961年，白马寺被中华人民共和国国务院公布为第一批全国重点文物保护单位之一。目前，白马寺占地面积约为200亩，根据白马寺佛教文化园区规划，白马寺的面积将达到1300亩，成为中国面积最大的佛寺。\n\n",
+  "lat": 34.72388889,
+  "lon": 112.59972222,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/7/7d/27467-Luoyang_%2849085730123%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "白马寺",
+   "lat": 34.7243309,
+   "lon": 112.5981357,
+   "type": "amenity/place_of_worship",
+   "name": "白马寺, 祖庭街, 白马寺社区, 白马寺镇, 瀍河回族区, 洛阳市, 孟津区, 河南省, 471943, 中国",
+   "url": "https://www.openstreetmap.org/way/1028861022"
+  },
+  {
+   "q": "白马寺",
+   "lat": 34.7175939,
+   "lon": 112.5887136,
+   "type": "railway/station",
+   "name": "白马寺, 中州东路, 枣园社区, 白马寺镇, 瀍河回族区, 洛阳市, 孟津区, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/3006173725"
+  },
+  {
+   "q": "白马寺",
+   "lat": 33.7708357,
+   "lon": 105.6624913,
+   "type": "place/village",
+   "name": "白马寺, 陈院镇, 成县, 陇南市, 甘肃省, 中国",
+   "url": "https://www.openstreetmap.org/node/6370863468"
+  },
+  {
+   "q": "White Horse Temple China",
+   "lat": 34.7243309,
+   "lon": 112.5981357,
+   "type": "amenity/place_of_worship",
+   "name": "白马寺, 祖庭街, 白马寺社区, 白马寺镇, 瀍河回族区, 洛阳市, 孟津区, 河南省, 471943, 中国",
+   "url": "https://www.openstreetmap.org/way/1028861022"
+  },
+  {
+   "q": "White Horse Temple China",
+   "lat": 35.7397492,
+   "lon": 117.4862662,
+   "type": "amenity/place_of_worship",
+   "name": "白马寺, 章新线, 石莱镇, 新泰市, 泰安市, 山东省, 271200, 中国",
+   "url": "https://www.openstreetmap.org/way/941511675"
+  },
+  {
+   "q": "White Horse Temple China",
+   "lat": 31.1619675,
+   "lon": 115.7695967,
+   "type": "amenity/place_of_worship",
+   "name": "白马寺, 白马大峡谷游步道, 天堂寨镇, 金寨县, 六安市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/node/9922743657"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q1264618",
+ "coordSources": [
+  "wikidata:Q1264618 (34.72389,112.59972)",
+  "zh.wikipedia:白马寺 (34.72389,112.59972)"
+ ]
+}

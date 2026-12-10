@@ -1,0 +1,69 @@
+{
+ "id": "pds-yaoshan",
+ "name": "尧山·中原大佛",
+ "en": "Yao Mountain",
+ "city": "平顶山市",
+ "county": "鲁山县",
+ "manifest": [
+  33.716,
+  112.349
+ ],
+ "entity": {
+  "qid": "Q924174",
+  "label": "中原大佛",
+  "itemLabel": "中原大佛",
+  "lat": 33.775278,
+  "lon": 112.451111,
+  "cat": "Spring Temple Buddha",
+  "img": "Spring Temple Buddha 1.jpg",
+  "zh": "中原大佛",
+  "en": "Spring_Temple_Buddha"
+ },
+ "entityDistKm": 11.51,
+ "wiki": {
+  "title": "中原大佛",
+  "intro": "中原大佛位于河南省平顶山市鲁山县赵村乡尧山脚下的佛泉寺，目前是世界第一高铜铸立佛，世界现存第二高雕像。中原大佛景区是中国国家5A级旅游景区。中原大佛的四周环围着九层山峰，加上大佛前四季长流的沙河水和佛泉汤地，景观资源丰富。景区内的天瑞吉祥金钟净重116吨，是载入吉尼斯世界纪录大全的世界上最大的外击青铜铸钟。",
+  "lat": 33.77550833,
+  "lon": 112.45461944,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/8/82/Spring_Temple_Buddha_picturing_Vairocana%2C_in_Lushan_County%2C_Henan%2C_China.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "尧山",
+   "lat": 33.7202826,
+   "lon": 112.2444462,
+   "type": "natural/peak",
+   "name": "尧山, 平顶山市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/6798951393"
+  },
+  {
+   "q": "尧山",
+   "lat": 25.3249279,
+   "lon": 110.3830981,
+   "type": "natural/peak",
+   "name": "尧山, 桂林市, 广西壮族自治区, 中国",
+   "url": "https://www.openstreetmap.org/node/3820829358"
+  },
+  {
+   "q": "尧山",
+   "lat": 35.7513131,
+   "lon": 117.3160128,
+   "type": "natural/peak",
+   "name": "尧山, 济宁市, 山东省, 中国",
+   "url": "https://www.openstreetmap.org/node/8712514914"
+  },
+  {
+   "q": "Yao Mountain China",
+   "lat": 35.7513131,
+   "lon": 117.3160128,
+   "type": "natural/peak",
+   "name": "尧山, 济宁市, 山东省, 中国",
+   "url": "https://www.openstreetmap.org/node/8712514914"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q924174",
+ "coordSources": [
+  "wikidata:Q924174 (33.77528,112.45111)",
+  "zh.wikipedia:中原大佛 (33.77551,112.45462)"
+ ]
+}

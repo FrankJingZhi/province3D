@@ -1,0 +1,40 @@
+{
+ "id": "ly-xiaolangdi",
+ "name": "黄河小浪底",
+ "en": "Xiaolangdi Dam",
+ "city": "洛阳市",
+ "county": "孟津区",
+ "manifest": [
+  34.921,
+  112.362
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "黄河小浪底",
+   "lat": 34.9139874,
+   "lon": 112.356416,
+   "type": "highway/bus_stop",
+   "name": "小浪底风景区西门, 官黄线, 马屯镇, 孟津区, 洛阳市, 孟津区, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/11093253327"
+  },
+  {
+   "q": "黄河小浪底",
+   "lat": 30.7646138,
+   "lon": 111.2862537,
+   "type": "amenity/school",
+   "name": "冯家湾小学（黄柏河校区）, 三峡工程对外专用公路, 小溪塔街道, 夷陵区, 宜昌市, 湖北省, 443002, 中国",
+   "url": "https://www.openstreetmap.org/way/997401811"
+  },
+  {
+   "q": "黄河小浪底",
+   "lat": 23.171783,
+   "lon": 113.48963,
+   "type": "leisure/park",
+   "name": "黄埔南岗河文教园区湿地公园, 石桥新村, 萝岗街道, 黄埔区, 广州市, 广东省, 中国",
+   "url": "https://www.openstreetmap.org/way/938400393"
+  }
+ ]
+}

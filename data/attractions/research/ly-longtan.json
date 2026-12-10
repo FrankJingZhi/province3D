@@ -1,0 +1,60 @@
+{
+ "id": "ly-longtan",
+ "name": "龙潭大峡谷",
+ "en": "Longtan Grand Canyon",
+ "city": "洛阳市",
+ "county": "新安县",
+ "manifest": [
+  34.976,
+  112.016
+ ],
+ "entity": {
+  "qid": "Q22101008",
+  "label": "Longtan Grand Canyon",
+  "itemLabel": "洛阳龙潭大峡谷",
+  "lat": 34.969,
+  "lon": 112.004,
+  "cat": "Longtan Grand Canyon",
+  "img": "WeChat Image 20201010210625.jpg",
+  "zh": "洛阳龙潭大峡谷",
+  "en": "Longtan_Grand_Canyon"
+ },
+ "entityDistKm": 1.34,
+ "wiki": {
+  "title": "洛阳龙潭大峡谷",
+  "intro": "洛阳龙潭大峡谷位于河南洛阳市新安县北部，是一条由紫红色石英砂岩经流水追踪下切形成的U型峡谷，全长12公里，谷内嶂谷、隘谷呈串珠状分布，是国家5A级旅游景区。2006年8月18日，大峡谷接受联合国教科文组织世界地质公园评审专家的验收，被评为“世界上最美的峡谷”，9月18日被正式命名为“世界地质公园”；同年11月入选“洛阳市新八大景”。",
+  "lat": null,
+  "lon": null,
+  "leadImage": ""
+ },
+ "osm": [
+  {
+   "q": "龙潭大峡谷",
+   "lat": 40.5522624,
+   "lon": 119.3455567,
+   "type": "tourism/attraction",
+   "name": "龙潭大峡谷自然风景区, 喇龟线, 圣主庙, 建昌县, 葫芦岛市, 辽宁省, 中国",
+   "url": "https://www.openstreetmap.org/node/12496209478"
+  },
+  {
+   "q": "龙潭大峡谷",
+   "lat": 22.4288496,
+   "lon": 114.0344787,
+   "type": "amenity/place_of_worship",
+   "name": "大樹下天后古廟, 大樹下東路, 崇正新村, 元朗區, 新界, 香港, 中国",
+   "url": "https://www.openstreetmap.org/way/302152960"
+  },
+  {
+   "q": "龙潭大峡谷",
+   "lat": 32.2099285,
+   "lon": 119.1445597,
+   "type": "highway/primary",
+   "name": "龙潭大道, 胡闸, 龙潭街道, 栖霞区, 南京市, 江苏省, 中国",
+   "url": "https://www.openstreetmap.org/way/879838250"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q22101008",
+ "coordSources": [
+  "wikidata:Q22101008 (34.96900,112.00400)"
+ ]
+}

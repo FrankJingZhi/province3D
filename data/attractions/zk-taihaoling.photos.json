@@ -1,0 +1,92 @@
+[
+ {
+  "file": "data/photos/zk-taihaoling_1.jpg",
+  "caption": "Tomb and Temple of Taihao, Huaiyang District",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260913_Tomb_and_Temple_of_Taihao_02.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20260913 Tomb and Temple of Taihao 02.jpg",
+  "date": "2026-09-13 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Taihao"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.96,
+   "metrics": {
+    "edge": 0.0835,
+    "flat": 0.001,
+    "entropy": 3.35,
+    "bright": 123.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/zk-taihaoling_2.jpg",
+  "caption": "Tomb and Temple of Taihao, Huaiyang District",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260913_Tomb_and_Temple_of_Taihao_04.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20260913 Tomb and Temple of Taihao 04.jpg",
+  "date": "2026-09-13 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Taihao"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0796,
+    "flat": 0.064,
+    "entropy": 3.69,
+    "bright": 135.0
+   }
+  }
+ },
+ {
+  "file": "data/photos/zk-taihaoling_3.jpg",
+  "caption": "Tomb and Temple of Taihao, Huaiyang District",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260913_Tomb_and_Temple_of_Taihao_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20260913 Tomb and Temple of Taihao 03.jpg",
+  "date": "2026-09-13 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Taihao"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.9,
+   "metrics": {
+    "edge": 0.0665,
+    "flat": 0.138,
+    "entropy": 3.36,
+    "bright": 140.2
+   }
+  }
+ }
+]

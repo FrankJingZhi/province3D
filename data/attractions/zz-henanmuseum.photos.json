@@ -1,0 +1,100 @@
+[
+ {
+  "file": "data/photos/zz-henanmuseum_1.jpg",
+  "caption": "The main hall of Henan Museum",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20210220_Henan_Museum_-_main_hall_01.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20210220 Henan Museum - main hall 01.jpg",
+  "date": "2021-02-20 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Main Building of Henan Museum (exterior) (depth 2)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "geoKm": 0.64,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Museum"
+   ],
+   "scenic": true,
+   "subject": "people/objects",
+   "camera": "Apple iPhone 12 Pro",
+   "ownLoc": true,
+   "photoLikeness": 0.73,
+   "metrics": {
+    "edge": 0.0364,
+    "flat": 0.27,
+    "entropy": 3.18,
+    "bright": 146.9
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-henanmuseum_2.jpg",
+  "caption": "Ceiling. Henan Provincial Museum, Zhengzhou.",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henan_Provincial_Museum_Ceiling.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Henan Provincial Museum Ceiling.jpg",
+  "date": "2007-06-16 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Main Building of Henan Museum (depth 1)",
+   "geoKm": 0.62,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Museum"
+   ],
+   "subject": "people/objects",
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.63,
+   "metrics": {
+    "edge": 0.0283,
+    "flat": 0.226,
+    "entropy": 1.93,
+    "bright": 38.9
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-henanmuseum_3.jpg",
+  "caption": "河南博物院大厅雕塑",
+  "author": "Cangminzho",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%8D%97%E5%8D%9A%E7%89%A9%E9%99%A2%E5%A4%A7%E5%8E%85%E9%9B%95%E5%A1%91.jpg",
+  "source": "Wikimedia Commons",
+  "title": "河南博物院大厅雕塑.jpg",
+  "date": "2018-01-05 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Main Building of Henan Museum (depth 1)",
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Museum"
+   ],
+   "subject": "people/objects",
+   "camera": "SONY ILCE-7RM2",
+   "ownLoc": true,
+   "photoLikeness": 0.96,
+   "metrics": {
+    "edge": 0.0531,
+    "flat": 0.008,
+    "entropy": 3.49,
+    "bright": 142.7
+   }
+  }
+ }
+]

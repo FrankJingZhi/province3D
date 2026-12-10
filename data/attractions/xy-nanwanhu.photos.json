@@ -1,0 +1,92 @@
+[
+ {
+  "file": "data/photos/xy-nanwanhu_1.jpg",
+  "caption": "Near Rooster Mt. and Xinyang City, Henan Pro",
+  "author": "Gary Lee Todd, Ph.D.",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanwan_Lake_-_10323566573.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Nanwan Lake - 10323566573.jpg",
+  "date": "2010-04-17 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Nanwan"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.87,
+   "metrics": {
+    "edge": 0.0469,
+    "flat": 0.094,
+    "entropy": 2.88,
+    "bright": 121.2
+   }
+  }
+ },
+ {
+  "file": "data/photos/xy-nanwanhu_2.jpg",
+  "caption": "Near Rooster Mt. and Xinyang City, Henan Pro",
+  "author": "Gary Lee Todd, Ph.D.",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanwan_Lake_Bird_Island_Emu_(10323427375).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Nanwan Lake Bird Island Emu (10323427375).jpg",
+  "date": "2010-04-17 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Nanwan"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.87,
+   "metrics": {
+    "edge": 0.0435,
+    "flat": 0.005,
+    "entropy": 2.57,
+    "bright": 102.0
+   }
+  }
+ },
+ {
+  "file": "data/photos/xy-nanwanhu_3.jpg",
+  "caption": "Near Rooster Mt. and Xinyang City, Henan Pro",
+  "author": "Gary Lee Todd, Ph.D.",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nanwan_Lake_-_10323423856.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Nanwan Lake - 10323423856.jpg",
+  "date": "2010-04-17 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Nanwan"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.76,
+   "metrics": {
+    "edge": 0.0454,
+    "flat": 0.258,
+    "entropy": 2.07,
+    "bright": 114.0
+   }
+  }
+ }
+]

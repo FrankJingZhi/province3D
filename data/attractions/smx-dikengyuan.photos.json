@@ -1,0 +1,31 @@
+[
+ {
+  "file": "data/photos/smx-dikengyuan_1.jpg",
+  "caption": "​地坑院",
+  "author": "Assifbus",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E9%97%A8%E5%B3%A1%E5%B8%82%E9%99%95%E5%B7%9E%E5%9C%B0%E5%8C%BA%E7%9A%84%E5%9C%B0%E5%9D%91%E9%99%A2.jpg",
+  "source": "Wikimedia Commons",
+  "title": "三门峡市陕州地区的地坑院.jpg",
+  "date": "2021-05-09",
+  "width": 1040,
+  "height": 1387,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "地坑院"
+   ],
+   "camera": "HUAWEI LLD-AL20",
+   "ownLoc": true,
+   "photoLikeness": 0.87,
+   "metrics": {
+    "edge": 0.0517,
+    "flat": 0.257,
+    "entropy": 3.54,
+    "bright": 150.3
+   }
+  }
+ }
+]

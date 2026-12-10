@@ -1,0 +1,61 @@
+[
+ {
+  "file": "data/photos/smx-hanguguan_1.jpg",
+  "caption": "函谷古關 （河南省靈寳縣） 老子が道德經一卷を書殘した函關、孟嘗君が鷄鳴を眞似てやつと遁",
+  "author": "Black Dragon Society",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_053_%22%E5%87%BD%E8%B0%B7%E5%8F%A4%E9%97%9C_%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%E9%9D%88%E5%AF%B3%E7%B8%A3%EF%BC%89%22.jpg",
+  "source": "Wikimedia Commons",
+  "title": "亜細亜大観 09 053 \"函谷古關 （河南省靈寳縣）\".jpg",
+  "date": "",
+  "width": 1040,
+  "height": 1623,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Hangu Pass (depth 0)",
+   "nameInMeta": "category",
+   "keywords": [
+    "老子",
+    "Hangu"
+   ],
+   "ownLoc": true,
+   "photoLikeness": 0.76,
+   "metrics": {
+    "edge": 0.05,
+    "flat": 0.248,
+    "entropy": 1.25,
+    "bright": 196.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/smx-hanguguan_2.jpg",
+  "caption": "關內山道 （河南省函谷關） 關後は見上げるやうな凹道の坂道だ。兩側は十數間も切り立つて、",
+  "author": "Black Dragon Society",
+  "license": "Public domain",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_054_%22%E9%97%9C%E5%85%A7%E5%B1%B1%E9%81%93_%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%E5%87%BD%E8%B0%B7%E9%97%9C%EF%BC%89%22.jpg",
+  "source": "Wikimedia Commons",
+  "title": "亜細亜大観 09 054 \"關內山道 （河南省函谷關）\".jpg",
+  "date": "",
+  "width": 500,
+  "height": 752,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Hangu Pass (depth 0)",
+   "nameInMeta": "category",
+   "keywords": [
+    "Hangu"
+   ],
+   "ownLoc": true,
+   "photoLikeness": 0.74,
+   "metrics": {
+    "edge": 0.048,
+    "flat": 0.273,
+    "entropy": 1.37,
+    "bright": 196.7
+   }
+  }
+ }
+]

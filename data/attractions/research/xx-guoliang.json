@@ -1,0 +1,60 @@
+{
+ "id": "xx-guoliang",
+ "name": "郭亮村·万仙山",
+ "en": "Guoliang Village",
+ "city": "新乡市",
+ "county": "辉县市",
+ "manifest": [
+  35.688,
+  113.599
+ ],
+ "entity": {
+  "qid": "Q1028829",
+  "label": "郭亮村",
+  "itemLabel": "郭亮村",
+  "lat": 35.7311,
+  "lon": 113.604,
+  "cat": "Guoliang Tunnel",
+  "img": "Guoliang tunnel road 2011-4-29 17-24-01 (5689275863).jpg",
+  "zh": "郭亮洞",
+  "en": "Guoliang_Tunnel"
+ },
+ "entityDistKm": 4.81,
+ "wiki": {
+  "title": "郭亮洞",
+  "intro": "郭亮洞（又名郭亮洞挂壁公路、郭亮隧道、郭亮隧道、万仙山绝壁长廊、郭亮村绝壁长廊）是中国河南省辉县市沙窑乡郭亮村开凿的隧道。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/0/02/Guoliang_tunnel_road_2011-4-29_17-24-01_%285689275863%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "郭亮村",
+   "lat": 35.7318986,
+   "lon": 113.5974111,
+   "type": "place/village",
+   "name": "郭亮村, 辉县市, 新乡市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/2282423687"
+  },
+  {
+   "q": "郭亮村",
+   "lat": 35.977173,
+   "lon": 113.1347014,
+   "type": "place/village",
+   "name": "郭良村, 长治市, 山西省, 中国",
+   "url": "https://www.openstreetmap.org/node/10199179327"
+  },
+  {
+   "q": "Guoliang Village China",
+   "lat": 35.7318986,
+   "lon": 113.5974111,
+   "type": "place/village",
+   "name": "郭亮村, 辉县市, 新乡市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/2282423687"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q1028829",
+ "coordSources": [
+  "wikidata:Q1028829 (35.73110,113.60400)"
+ ]
+}

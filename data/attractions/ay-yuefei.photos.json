@@ -1,0 +1,68 @@
+[
+ {
+  "file": "data/photos/ay-yuefei_1.jpg",
+  "caption": "Yue Fei Temple in Tangyin",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250831_Yue_Fei_Temple_in_Tangyin_01.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20250831 Yue Fei Temple in Tangyin 01.jpg",
+  "date": "2025-08-31 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Yue Fei Temple, Tangyin (depth 0)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Yue",
+    "Fei"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.91,
+   "metrics": {
+    "edge": 0.0785,
+    "flat": 0.144,
+    "entropy": 3.46,
+    "bright": 126.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/ay-yuefei_2.jpg",
+  "caption": "Yue Fei, 1103-1142, was a great Southern Son",
+  "author": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memorial_Hall_of_the_Subordinate_Generals,_Yue_Fei_Temple_(10196497975).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Memorial Hall of the Subordinate Generals, Yue Fei Temple (10196497975).jpg",
+  "date": "2010-06-10 0",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Yue Fei Temple, Tangyin (depth 0)",
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Yue",
+    "Fei"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0625,
+    "flat": 0.012,
+    "entropy": 3.15,
+    "bright": 87.6
+   }
+  }
+ }
+]

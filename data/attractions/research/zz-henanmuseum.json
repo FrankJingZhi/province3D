@@ -1,0 +1,53 @@
+{
+ "id": "zz-henanmuseum",
+ "name": "河南博物院",
+ "en": "Henan Museum",
+ "city": "郑州市",
+ "county": "金水区",
+ "manifest": [
+  34.7893,
+  113.673
+ ],
+ "entity": {
+  "qid": "Q857752",
+  "label": "Henan Museum",
+  "itemLabel": "河南博物院",
+  "lat": 34.788889,
+  "lon": 113.666111,
+  "cat": "Henan Museum",
+  "img": "20210220 Henan Museum - main hall 01.jpg",
+  "zh": "河南博物院",
+  "en": "Henan_Museum"
+ },
+ "entityDistKm": 0.63,
+ "wiki": {
+  "title": "河南博物院",
+  "intro": "河南博物院位于中华人民共和国河南省郑州市金水区文化路街道农业路8号，是一所国家级的大型现代化综合博物馆，国家级重点博物院之一，前身是河南省博物馆。河南省博物院是中国近代较早创立的博物馆，自民国十六年在冯玉祥的主导下建立，距今已有八十多年历史，抗日战争期间，河南博物院的部分珍贵文物几经辗转最终被珍藏在台湾国立历史博物馆。大陆的河南博物院馆址几经变更，最初的馆址位于开封市龙亭区三胜街31号，1961年搬迁至郑州市。目前的馆舍于1997年开放。\n目前馆藏文物多来自于二十世纪初淅川、洛阳、三门峡、辉县、新郑、安阳等地的考古发掘，数量达13万多件，史前文物、商周青铜器、历代陶瓷器、玉器最具特色。其中国家一级文物与国家二级文物5000余件，历史文化艺术价值极高。当世中国之博物馆，以藏品而言，除故宫博物院外，河南博物馆当属第二。",
+  "lat": 34.78896111,
+  "lon": 113.66607222,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/7/70/20210220_Henan_Museum_-_main_hall_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "河南博物院",
+   "lat": 34.7892878,
+   "lon": 113.6659927,
+   "type": "tourism/museum",
+   "name": "河南博物院, 农业路, 文化路街道, 金水区, 郑州市, 河南省, 450011, 中国",
+   "url": "https://www.openstreetmap.org/relation/10044713"
+  },
+  {
+   "q": "Henan Museum China",
+   "lat": 34.7892878,
+   "lon": 113.6659927,
+   "type": "tourism/museum",
+   "name": "河南博物院, 农业路, 文化路街道, 金水区, 郑州市, 河南省, 450011, 中国",
+   "url": "https://www.openstreetmap.org/relation/10044713"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q857752",
+ "coordSources": [
+  "wikidata:Q857752 (34.78889,113.66611)",
+  "zh.wikipedia:河南博物院 (34.78896,113.66607)"
+ ]
+}

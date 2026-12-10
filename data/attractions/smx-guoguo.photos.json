@@ -1,0 +1,100 @@
+[
+ {
+  "file": "data/photos/smx-guoguo_1.jpg",
+  "caption": "Late Western Zhou/Early Spring and Autumn, G",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guo_State_Shields.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Guo State Shields.jpg",
+  "date": "2012-02-24 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.94,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Guo",
+    "State"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 600D",
+   "ownLoc": true,
+   "photoLikeness": 0.92,
+   "metrics": {
+    "edge": 0.0497,
+    "flat": 0.007,
+    "entropy": 2.52,
+    "bright": 91.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/smx-guoguo_2.jpg",
+  "caption": "Late Western Zhou/Early Spring and Autumn, G",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guo_State_Tombs_Museum_Introduction.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Guo State Tombs Museum Introduction.jpg",
+  "date": "2012-02-24 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.94,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Guo",
+    "State"
+   ],
+   "scenic": true,
+   "subject": "people/objects",
+   "camera": "Canon Canon EOS 600D",
+   "ownLoc": true,
+   "photoLikeness": 0.89,
+   "metrics": {
+    "edge": 0.0455,
+    "flat": 0.0,
+    "entropy": 2.56,
+    "bright": 138.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/smx-guoguo_3.jpg",
+  "caption": "Late Western Zhou/Early Spring and Autumn, G",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guo_State_Tombs_Museum_Relief_1.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Guo State Tombs Museum Relief 1.jpg",
+  "date": "2012-02-24 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.94,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Guo",
+    "State"
+   ],
+   "scenic": true,
+   "subject": "people/objects",
+   "camera": "Canon Canon EOS 600D",
+   "ownLoc": true,
+   "photoLikeness": 0.87,
+   "metrics": {
+    "edge": 0.0433,
+    "flat": 0.0,
+    "entropy": 2.52,
+    "bright": 129.6
+   }
+  }
+ }
+]

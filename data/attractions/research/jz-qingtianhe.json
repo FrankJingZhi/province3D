@@ -1,0 +1,85 @@
+{
+ "id": "jz-qingtianhe",
+ "name": "青天河",
+ "en": "Qingtian River",
+ "city": "焦作市",
+ "county": "博爱县",
+ "manifest": [
+  35.265,
+  113.03
+ ],
+ "entity": {
+  "qid": "Q17028371",
+  "label": "青天河",
+  "itemLabel": "青天河",
+  "lat": 35.32083333,
+  "lon": 112.98027778,
+  "cat": "",
+  "img": "",
+  "zh": "青天河",
+  "en": ""
+ },
+ "entityDistKm": 7.68,
+ "wiki": {
+  "title": "青天河",
+  "intro": "青天河风景名胜区，简称青天河，是位于中国河南省焦作市博爱县北部的景区。地处太行山南麓，以丹河峡谷、青天河水库以及周围山地景观为主体。2005年12月，青天河被中华人民共和国国务院列入第六批国家重点风景名胜区名单。中国文旅部国家5A级旅游景区名录将其与云台山、神农山共同列为“焦作市云台山－神农山－青天河风景区”。\n青天河同时位于云台山世界地质公园范围内。全球地质公园网络的资料将青天河列为云台山世界地质公园的组成景区之一，与云台山、青龙峡、峰林峡和神农山等景区共同构成该地质公园。",
+  "lat": 35.32083333,
+  "lon": 112.98027778,
+  "leadImage": ""
+ },
+ "osm": [
+  {
+   "q": "青天河",
+   "lat": 35.3710556,
+   "lon": 112.9972875,
+   "type": "waterway/river",
+   "name": "青天河, 晋城市, 焦作市, 山西省, 中国",
+   "url": "https://www.openstreetmap.org/way/239990557"
+  },
+  {
+   "q": "青天河",
+   "lat": 35.3146919,
+   "lon": 112.979888,
+   "type": "waterway/river",
+   "name": "青天河, 泽州县, 博爱县, 焦作市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/537979229"
+  },
+  {
+   "q": "青天河",
+   "lat": 35.32068,
+   "lon": 112.9802657,
+   "type": "waterway/river",
+   "name": "青天河, 泽州县, 晋城市, 山西省, 中国",
+   "url": "https://www.openstreetmap.org/way/537979228"
+  },
+  {
+   "q": "Qingtian River China",
+   "lat": 35.3710556,
+   "lon": 112.9972875,
+   "type": "waterway/river",
+   "name": "青天河, 晋城市, 焦作市, 山西省, 中国",
+   "url": "https://www.openstreetmap.org/way/239990557"
+  },
+  {
+   "q": "Qingtian River China",
+   "lat": 35.3146919,
+   "lon": 112.979888,
+   "type": "waterway/river",
+   "name": "青天河, 泽州县, 博爱县, 焦作市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/537979229"
+  },
+  {
+   "q": "Qingtian River China",
+   "lat": 35.32068,
+   "lon": 112.9802657,
+   "type": "waterway/river",
+   "name": "青天河, 泽州县, 晋城市, 山西省, 中国",
+   "url": "https://www.openstreetmap.org/way/537979228"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q17028371",
+ "coordSources": [
+  "wikidata:Q17028371 (35.32083,112.98028)",
+  "zh.wikipedia:青天河 (35.32083,112.98028)"
+ ]
+}

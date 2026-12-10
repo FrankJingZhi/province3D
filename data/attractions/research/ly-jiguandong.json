@@ -1,0 +1,60 @@
+{
+ "id": "ly-jiguandong",
+ "name": "鸡冠洞",
+ "en": "Jiguan Cave",
+ "city": "洛阳市",
+ "county": "栾川县",
+ "manifest": [
+  33.773,
+  111.568
+ ],
+ "entity": {
+  "qid": "Q27963615",
+  "label": "Jiguan Cave",
+  "itemLabel": "鸡冠洞",
+  "lat": 33.788503,
+  "lon": 111.619949,
+  "cat": "",
+  "img": "河南 栾川县 鸡冠洞 - panoramio.jpg",
+  "zh": "鸡冠洞",
+  "en": "Jiguan_Cave"
+ },
+ "entityDistKm": 5.1,
+ "wiki": {
+  "title": "鸡冠洞",
+  "intro": "鸡冠洞位于河南省洛阳市栾川县，县城西三公里，秦岭余脉伏牛山支脉鸡冠山的半山腰上，海拔1021米，鸡冠洞是一处大型的石灰岩溶洞，喀斯特岩溶地貌。鸡冠洞长达5600米，供观赏长度1800余米，观赏面积2.3万平方米。此类洞穴在北方少见，被誉为北国第一洞府。2012年1月9日被中国国家旅游局授予国家5A级旅游景区称号。",
+  "lat": null,
+  "lon": null,
+  "leadImage": ""
+ },
+ "osm": [
+  {
+   "q": "鸡冠洞",
+   "lat": 39.8393713,
+   "lon": 115.9760159,
+   "type": "natural/cave_entrance",
+   "name": "机关洞, 机关洞小道（非成熟路线、危险）, 河北镇, 房山区, 北京市, 中国",
+   "url": "https://www.openstreetmap.org/node/11694178302"
+  },
+  {
+   "q": "Jiguan Cave China",
+   "lat": 45.3024982,
+   "lon": 130.9742213,
+   "type": "boundary/administrative",
+   "name": "鸡冠区, 鸡西市, 黑龙江省, 158100, 中国",
+   "url": "https://www.openstreetmap.org/relation/2978851"
+  },
+  {
+   "q": "Jiguan Cave China",
+   "lat": 43.4727157,
+   "lon": 129.8605509,
+   "type": "place/town",
+   "name": "鸡冠乡, 汪清县, 延边朝鲜族自治州, 吉林省, 中国",
+   "url": "https://www.openstreetmap.org/node/3497308759"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q27963615",
+ "coordSources": [
+  "wikidata:Q27963615 (33.78850,111.61995)"
+ ]
+}

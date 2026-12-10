@@ -1,0 +1,84 @@
+{
+ "id": "ly-baiyunshan",
+ "name": "白云山",
+ "en": "Baiyun Mountain",
+ "city": "洛阳市",
+ "county": "嵩县",
+ "manifest": [
+  33.918,
+  111.851
+ ],
+ "entity": {
+  "qid": "Q15931831",
+  "label": "Baiyun Mountain",
+  "itemLabel": "白云山 (洛阳)",
+  "lat": 33.68139722,
+  "lon": 111.84734167,
+  "cat": "Baiyun Mountain, Luoyang",
+  "img": "Baiyun montain,luoyang3.jpg",
+  "zh": "白云山_(洛阳)",
+  "en": "Baiyun_Mountain_(Henan)"
+ },
+ "entityDistKm": 26.31,
+ "wiki": {
+  "title": "白云山 (洛阳)",
+  "intro": "白云山位于河南省洛阳市嵩县南部，属于伏牛山山系，此山因云多而奇、美而幻而得名。主峰玉皇顶海拔2216米。洛阳白云山景区是国家级森林公园、国家级自然保护区、国家5A级旅游景区、曾被评为中国十佳休闲胜地，景区总面积约为168平方公里。",
+  "lat": null,
+  "lon": null,
+  "leadImage": ""
+ },
+ "osm": [
+  {
+   "q": "白云山",
+   "lat": 43.258784,
+   "lon": 143.1152487,
+   "type": "natural/peak",
+   "name": "白雲山, 上士幌町, 河東郡, 十勝綜合振興局, 北海道, 北海道地方, 日本",
+   "url": "https://www.openstreetmap.org/node/5279537105"
+  },
+  {
+   "q": "白云山",
+   "lat": 25.1277511,
+   "lon": 121.5466779,
+   "type": "natural/peak",
+   "name": "白雲山, 臺北市, 11191, 臺灣",
+   "url": "https://www.openstreetmap.org/node/2482626114"
+  },
+  {
+   "q": "白云山",
+   "lat": 33.683709,
+   "lon": 111.8298605,
+   "type": "natural/peak",
+   "name": "白云山, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/11350793660"
+  },
+  {
+   "q": "Baiyun Mountain China",
+   "lat": 30.1327303,
+   "lon": 118.1627052,
+   "type": "tourism/hotel",
+   "name": "白云宾馆, 莲花峰自2023年12月关闭, 炼丹峰, 黄山风景区, 黄山区, 黄山市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/relation/9913538"
+  },
+  {
+   "q": "Baiyun Mountain China",
+   "lat": 30.1327303,
+   "lon": 118.1627052,
+   "type": "building/hotel",
+   "name": "白云宾馆, 莲花峰自2023年12月关闭, 炼丹峰, 黄山风景区, 黄山区, 黄山市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/way/137552729"
+  },
+  {
+   "q": "Baiyun Mountain China",
+   "lat": 30.133241,
+   "lon": 118.1613665,
+   "type": "building/yes",
+   "name": "白云宾馆一号楼, 莲花峰自2023年12月关闭, 炼丹峰, 黄山风景区, 黄山区, 黄山市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/way/133585649"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q15931831",
+ "coordSources": [
+  "wikidata:Q15931831 (33.68140,111.84734)"
+ ]
+}

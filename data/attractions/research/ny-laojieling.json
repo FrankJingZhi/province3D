@@ -1,0 +1,52 @@
+{
+ "id": "ny-laojieling",
+ "name": "伏牛山老界岭",
+ "en": "Laojieling",
+ "city": "南阳市",
+ "county": "西峡县",
+ "manifest": [
+  33.655,
+  111.539
+ ],
+ "entity": {
+  "qid": "Q10885309",
+  "label": "伏牛山",
+  "itemLabel": "伏牛山",
+  "lat": 33.66261667,
+  "lon": 111.78668611,
+  "cat": "",
+  "img": "河南 伏牛山 远山的呼唤 - panoramio.jpg",
+  "zh": "伏牛山",
+  "en": "Funiu_Mountains"
+ },
+ "entityDistKm": 22.94,
+ "wiki": {
+  "title": "伏牛山",
+  "intro": "伏牛山位于中国河南省西部，为秦岭的东延余脉，呈西北至东南走向。它西至河南与陕西省交界，东至方城北部，北接熊耳山和外方山，南至南阳盆地。长400余公里，宽约40至70公里，山脉主脊高度约1500米，总面积约为20,000平方公里。是黄河、淮河、长江水系的分水岭。名称最早见于唐初李泰所著《括地志》一书，亦名猛山。\n伏牛山绝大部分属中山，海拔2000米以上的山峰有玉皇山（海拔2057.9米）、龙池曼（海拔2129米）、老君山（海拔2192.1米）、鸡角尖（海拔2212.5米），最高峰是白云山玉皇顶（海拔2216米）。\n伏牛山岩层由片麻岩、片岩、大理岩和花岗岩体等组成，主要研产矿产有铜、铅锌和铬等，山区有森林及草原分布，有林业及牧业发展，植被依高度呈垂直分布，从暖温带落叶阔叶林向北亚热带常绿落叶混交林过渡。该地区的土壤主要为棕壤、黄棕壤和褐土。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Funiu_mountain.png?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "伏牛山老界岭",
+   "lat": 22.4620288,
+   "lon": 113.9825225,
+   "type": "place/locality",
+   "name": "膊頭嶺, 和平區, 陶家村, 元朗區, 新界, 香港, 中国",
+   "url": "https://www.openstreetmap.org/node/9592025425"
+  },
+  {
+   "q": "伏牛山老界岭",
+   "lat": 22.4579249,
+   "lon": 113.9831407,
+   "type": "highway/unclassified",
+   "name": "雞伯嶺路, 和平區, 沙江廟村, 元朗區, 新界, 香港, 中国",
+   "url": "https://www.openstreetmap.org/way/107953063"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q10885309",
+ "coordSources": [
+  "wikidata:Q10885309 (33.66262,111.78669)"
+ ]
+}

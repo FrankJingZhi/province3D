@@ -1,0 +1,101 @@
+[
+ {
+  "file": "data/photos/ly-ertou_1.jpg",
+  "caption": "Erlitou Xia Capital Site Museum",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240815_Erlitou_Xia_Capital_Site_Museum_01.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20240815 Erlitou Xia Capital Site Museum 01.jpg",
+  "date": "2024-08-15 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Erlitou Site Museum of the Xia Capital (depth 0)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "geoKm": 1.64,
+   "nameInMeta": "category",
+   "keywords": [
+    "Erlitou"
+   ],
+   "subject": "people/objects",
+   "camera": "DJI FC3170",
+   "ownLoc": true,
+   "photoLikeness": 0.79,
+   "metrics": {
+    "edge": 0.0415,
+    "flat": 0.275,
+    "entropy": 3.49,
+    "bright": 132.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-ertou_2.jpg",
+  "caption": "​二里头夏都遗址博物馆正门",
+  "author": "Tim Wu",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Main_Entrance,_Erlitou_Site_Museum_of_the_Xia_Capital_20241001.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Main Entrance, Erlitou Site Museum of the Xia Capital 20241001.jpg",
+  "date": "2024-10-01 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Erlitou Site Museum of the Xia Capital (depth 0)",
+   "geoKm": 1.6,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "二里头",
+    "夏都",
+    "Erlitou"
+   ],
+   "scenic": true,
+   "subject": "people/objects",
+   "camera": "Apple iPhone 15 Pro",
+   "ownLoc": true,
+   "photoLikeness": 0.8,
+   "metrics": {
+    "edge": 0.0339,
+    "flat": 0.083,
+    "entropy": 3.42,
+    "bright": 158.5
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-ertou_3.jpg",
+  "caption": "Xinxiang City Museum, Henan Province. Comple",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erlitou_Culture_Pottery_Dou.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Erlitou Culture Pottery Dou.jpg",
+  "date": "2011-11-29 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Erlitou"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 600D",
+   "ownLoc": true,
+   "photoLikeness": 0.77,
+   "metrics": {
+    "edge": 0.0304,
+    "flat": 0.008,
+    "entropy": 2.67,
+    "bright": 127.0
+   }
+  }
+ }
+]

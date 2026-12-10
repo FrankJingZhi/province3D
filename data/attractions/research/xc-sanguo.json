@@ -1,0 +1,52 @@
+{
+ "id": "xc-sanguo",
+ "name": "春秋楼·曹丞相府",
+ "en": "Chunqiu Tower",
+ "city": "许昌市",
+ "county": "魏都区",
+ "manifest": [
+  34.026,
+  113.818
+ ],
+ "entity": {
+  "qid": "Q16335114",
+  "label": "春秋楼",
+  "itemLabel": "春秋楼",
+  "lat": 34.02722222,
+  "lon": 113.8275,
+  "cat": "Chunqiu Lou (Xuchang)",
+  "img": "Xuchang Chunqiu Lou 2013.09.01 14-30-41.jpg",
+  "zh": "春秋楼_(许昌)",
+  "en": ""
+ },
+ "entityDistKm": 0.89,
+ "wiki": {
+  "title": "春秋楼 (许昌)",
+  "intro": "春秋楼位于中国河南省许昌市魏都区文庙前街，与许昌文庙毗邻。2000年9月，河南省人民政府将两处建筑一同列为第三批河南省文物保护单位，总序号100。\n春秋楼原为许昌城内的关帝庙，原建筑仅存春秋楼。春秋楼得名于关羽降曹入许都，“秉烛达旦”夜读《春秋》的典故，故俗称“秉烛达旦处”。",
+  "lat": null,
+  "lon": null,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/0/04/Xuchang_Chunqiu_Lou_2013.09.01_14-30-41.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "春秋楼",
+   "lat": 33.977082,
+   "lon": 113.1952552,
+   "type": "building/yes",
+   "name": "春秋楼, 郏景路, 龙山街道, 郏县, 平顶山市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1353888591"
+  },
+  {
+   "q": "春秋楼",
+   "lat": 35.8970036,
+   "lon": 111.498006,
+   "type": "amenity/place_of_worship",
+   "name": "关帝楼, 临台线, 东秦村, 秦庄村, 陶寺乡, 襄汾县, 临汾市, 山西省, 041500, 中国",
+   "url": "https://www.openstreetmap.org/way/1551063496"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q16335114",
+ "coordSources": [
+  "wikidata:Q16335114 (34.02722,113.82750)"
+ ]
+}

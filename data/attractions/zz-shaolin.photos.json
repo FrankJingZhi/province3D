@@ -1,0 +1,100 @@
+[
+ {
+  "file": "data/photos/zz-shaolin_1.jpg",
+  "caption": "Nestled in the Mount Songshan of Central Chi",
+  "author": "xiquinhosilva",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:15365-Dengfeng_(48549693992).jpg",
+  "source": "Wikimedia Commons",
+  "title": "15365-Dengfeng (48549693992).jpg",
+  "date": "2019-06-08 1",
+  "width": 1040,
+  "height": 692,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Shaolin Monastery (depth 0)",
+   "geoKm": 0.6,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Shaolin",
+    "Temple"
+   ],
+   "scenic": true,
+   "camera": "NIKON CORPORATION NIKON Z 6",
+   "ownLoc": true,
+   "photoLikeness": 0.8,
+   "metrics": {
+    "edge": 0.0497,
+    "flat": 0.354,
+    "entropy": 3.11,
+    "bright": 145.2
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-shaolin_2.jpg",
+  "caption": "Dengfeng, Henan Province. Complete indexed p",
+  "author": "Gary Todd from Xinzheng, China",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shaolin_Temple_(10199450903).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Shaolin Temple (10199450903).jpg",
+  "date": "2007-12-15 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Shaolin Monastery Mahavira Hall (depth 1)",
+   "geoKm": 0.6,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Shaolin",
+    "Temple"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.93,
+   "metrics": {
+    "edge": 0.0666,
+    "flat": 0.075,
+    "entropy": 3.35,
+    "bright": 117.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-shaolin_3.jpg",
+  "caption": "Steles in Shaolin Temple",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241103_Steles_in_Shaolin_Temple_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20241103 Steles in Shaolin Temple 03.jpg",
+  "date": "2024-11-03 1",
+  "width": 760,
+  "height": 1140,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Shaolin Monastery (depth 0)",
+   "geoKm": 0.57,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Shaolin",
+    "Temple"
+   ],
+   "scenic": true,
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0789,
+    "flat": 0.001,
+    "entropy": 3.14,
+    "bright": 133.6
+   }
+  }
+ }
+]

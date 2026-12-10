@@ -1,0 +1,60 @@
+{
+ "id": "kf-qingming",
+ "name": "清明上河园",
+ "en": "Millennium City Park",
+ "city": "开封市",
+ "county": "龙亭区",
+ "manifest": [
+  34.8125,
+  114.337
+ ],
+ "entity": {
+  "qid": "Q15909131",
+  "label": "Millennium City Park",
+  "itemLabel": "清明上河园",
+  "lat": 34.80986,
+  "lon": 114.3342,
+  "cat": "Millennium City Park",
+  "img": "Millennium City Park 02.jpg",
+  "zh": "清明上河园",
+  "en": ""
+ },
+ "entityDistKm": 0.39,
+ "wiki": {
+  "title": "清明上河园",
+  "intro": "清明上河园是位于中华人民共和国河南省开封市龙亭区龙亭西路5号龙亭湖西岸的宋代文化主题公园，同时也是中国国家5A级旅游景区和中国非物质文化遗产展演基地，1998年10月28日正式对外开放。\n它是以画家张择端的写实画作《清明上河图》为蓝本，按照《营造法式》为建设标准，以宋朝市井文化、民俗风情、皇家园林和古代娱乐为题材，以游客参与体验为特点的文化主题公园。2009年，清明上河园成为中国世界纪录协会中国第一座以绘画作品为原型的仿古主题公园。",
+  "lat": null,
+  "lon": null,
+  "leadImage": ""
+ },
+ "osm": [
+  {
+   "q": "清明上河园",
+   "lat": 36.0191961,
+   "lon": 119.4025645,
+   "type": "landuse/commercial",
+   "name": "清明上河园, 五里堡社区, 密州街道, 诸城市, 潍坊市, 山东省, 中国",
+   "url": "https://www.openstreetmap.org/way/711030020"
+  },
+  {
+   "q": "清明上河园",
+   "lat": 34.8098675,
+   "lon": 114.3341353,
+   "type": "tourism/theme_park",
+   "name": "清明上河园, 5号, 龙亭西路, 午朝门街道, 龙亭区, 开封市, 河南省, 475000, 中国",
+   "url": "https://www.openstreetmap.org/relation/9905330"
+  },
+  {
+   "q": "Millennium City Park China",
+   "lat": 34.8098675,
+   "lon": 114.3341353,
+   "type": "tourism/theme_park",
+   "name": "清明上河园, 5号, 龙亭西路, 大兴街道, 龙亭区, 开封市, 河南省, 475000, 中国",
+   "url": "https://www.openstreetmap.org/relation/9905330"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q15909131",
+ "coordSources": [
+  "wikidata:Q15909131 (34.80986,114.33420)"
+ ]
+}

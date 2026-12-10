@@ -1,0 +1,40 @@
+{
+ "id": "xc-pangdonglai",
+ "name": "胖东来·天使城",
+ "en": "Pangdonglai",
+ "city": "许昌市",
+ "county": "魏都区",
+ "manifest": [
+  34.041,
+  113.852
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "胖东来",
+   "lat": 35.3044076,
+   "lon": 113.9047332,
+   "type": "shop/mall",
+   "name": "胖东来(三胖), 平原路, 渠东街道, 新乡市, 洪门镇, 红旗区, 新乡市, 河南省, 453000, 中国",
+   "url": "https://www.openstreetmap.org/way/1481393436"
+  },
+  {
+   "q": "Pangdonglai China",
+   "lat": 35.2992067,
+   "lon": 113.8643791,
+   "type": "landuse/retail",
+   "name": "胖东来生活广场, 健康路街道, 金家营村, 卫滨区, 新乡市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/9823679"
+  },
+  {
+   "q": "Pangdonglai China",
+   "lat": 35.3014926,
+   "lon": 113.8732486,
+   "type": "shop/mall",
+   "name": "DL胖东来, 劳动中街, 东街街道, 新乡市, 红旗区, 新乡市, 河南省, 453000, 中国",
+   "url": "https://www.openstreetmap.org/way/1371649548"
+  }
+ ]
+}

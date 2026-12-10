@@ -1,0 +1,53 @@
+{
+ "id": "ny-danjiang",
+ "name": "丹江大观苑·渠首",
+ "en": "Danjiangkou Reservoir",
+ "city": "南阳市",
+ "county": "淅川县",
+ "manifest": [
+  32.686,
+  111.706
+ ],
+ "entity": {
+  "qid": "Q28798322",
+  "label": "Danjiangkou Reservoir",
+  "itemLabel": "丹江口水库",
+  "lat": 32.565,
+  "lon": 111.485277777,
+  "cat": "Danjiangkou Reservoir",
+  "img": "",
+  "zh": "丹江口水库",
+  "en": "Danjiangkou_Reservoir"
+ },
+ "entityDistKm": 24.66,
+ "wiki": {
+  "title": "丹江口水库",
+  "intro": "丹江口水库是中华人民共和国中部汉江中上游的一座大型水库，横跨鄂、豫两省，库区主要分布于湖北省丹江口市和河南省南阳市淅川县境内。丹江口水库是以供水、防洪、发电为主，兼具灌溉、养殖等功能的大（一）型人工水库，属多年调节型水库，由1958年修建的丹江口水利枢纽工程和2005年10月开工的丹江口大坝主体加高工程完工后蓄水形成。南水北调中线一期工程使丹江口水库的总面积达1022.75平方公里，库容339.1亿立方米。正常蓄水位170米，死水位150米。是南水北调中线工程的唯一水源地，也是中国国家一级水源保护区。\n\n",
+  "lat": 32.71899722,
+  "lon": 111.55088889,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Danjiangkou_Reservoir.svg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "丹江大观苑",
+   "lat": 32.8338677,
+   "lon": 111.5467755,
+   "type": "leisure/park",
+   "name": "丹江大观苑, 唐庄, 淅川县, 南阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/12942006"
+  },
+  {
+   "q": "Danjiangkou Reservoir China",
+   "lat": 32.741547,
+   "lon": 111.5980934,
+   "type": "water/reservoir",
+   "name": "丹江口水库, 郧阳区, 十堰市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/936544"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q28798322",
+ "coordSources": [
+  "wikidata:Q28798322 (32.56500,111.48528)",
+  "zh.wikipedia:丹江口水库 (32.71900,111.55089)"
+ ]
+}

@@ -1,0 +1,98 @@
+[
+ {
+  "file": "data/photos/jz-yuntaishan_1.jpg",
+  "caption": "Highest waterfall in Asia; national geopark,",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Yuntai_Shan_08.jpg",
+  "source": "Wikimedia Commons",
+  "title": "2009 Yuntai Shan 08.jpg",
+  "date": "2009-05-16 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Yuntai Mountain, Henan (depth 0)",
+   "geoKm": 0.83,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Yuntai"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0545,
+    "flat": 0.0,
+    "entropy": 2.88,
+    "bright": 96.1
+   }
+  }
+ },
+ {
+  "file": "data/photos/jz-yuntaishan_2.jpg",
+  "caption": "Highest waterfall in Asia; national geopark,",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_Yuntai_Shan_10.jpg",
+  "source": "Wikimedia Commons",
+  "title": "2009 Yuntai Shan 10.jpg",
+  "date": "2009-05-16 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Yuntai Mountain, Henan (depth 0)",
+   "geoKm": 0.83,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Yuntai"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.88,
+   "metrics": {
+    "edge": 0.0452,
+    "flat": 0.0,
+    "entropy": 2.52,
+    "bright": 131.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/jz-yuntaishan_3.jpg",
+  "caption": "Mountain in Henan Province. Complete indexed",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Yuntai_Shan_05.jpg",
+  "source": "Wikimedia Commons",
+  "title": "2006 Yuntai Shan 05.jpg",
+  "date": "2001-01-01 1",
+  "width": 760,
+  "height": 570,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Yuntai Mountain, Henan (depth 0)",
+   "geoKm": 0.88,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Yuntai"
+   ],
+   "scenic": true,
+   "camera": "Minolta Co., Ltd. DiMAGE S414",
+   "ownLoc": true,
+   "photoLikeness": 0.93,
+   "metrics": {
+    "edge": 0.0733,
+    "flat": 0.0,
+    "entropy": 2.75,
+    "bright": 97.5
+   }
+  }
+ }
+]

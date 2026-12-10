@@ -1,0 +1,33 @@
+[
+ {
+  "file": "data/photos/ny-laojieling_1.jpg",
+  "caption": "​河南 伏牛山 远山的呼唤",
+  "author": "Nyx Ning",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%B2%B3%E5%8D%97_%E4%BC%8F%E7%89%9B%E5%B1%B1_%E8%BF%9C%E5%B1%B1%E7%9A%84%E5%91%BC%E5%94%A4_-_panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "title": "河南 伏牛山 远山的呼唤 - panoramio.jpg",
+  "date": "Taken on 16 ",
+  "width": 1040,
+  "height": 780,
+  "evidenceWeak": false,
+  "evidence": {
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "keywords": [
+    "伏牛山"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon PowerShot G1 X",
+   "ownLoc": true,
+   "photoLikeness": 0.55,
+   "metrics": {
+    "edge": 0.0195,
+    "flat": 0.289,
+    "entropy": 2.33,
+    "bright": 137.9
+   }
+  }
+ }
+]

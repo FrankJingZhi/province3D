@@ -1,0 +1,64 @@
+[
+ {
+  "file": "data/photos/lh-shalihe_1.jpg",
+  "caption": "​漯河沙澧河风景区两河交汇处风景",
+  "author": "Fengyqf",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luohe_Shali_Park_tower.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Luohe Shali Park tower.jpg",
+  "date": "2016-10-02",
+  "width": 1040,
+  "height": 769,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.87,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "沙澧河",
+    "Shali"
+   ],
+   "scenic": true,
+   "camera": "Nexus 5 LGE",
+   "ownLoc": true,
+   "photoLikeness": 0.71,
+   "metrics": {
+    "edge": 0.0312,
+    "flat": 0.218,
+    "entropy": 3.2,
+    "bright": 104.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/lh-shalihe_2.jpg",
+  "caption": "​漯河市沙澧河交汇处",
+  "author": "Hillocks",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%BC%AF%E6%B9%BE%E6%B1%87%E5%8F%8C%E6%B5%81.jpg",
+  "source": "Wikimedia Commons",
+  "title": "漯湾汇双流.jpg",
+  "date": "2019-07-29 0",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.7,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "沙澧河"
+   ],
+   "camera": "Hasselblad L1D-20c",
+   "ownLoc": true,
+   "photoLikeness": 0.68,
+   "metrics": {
+    "edge": 0.0283,
+    "flat": 0.255,
+    "entropy": 3.26,
+    "bright": 132.4
+   }
+  }
+ }
+]

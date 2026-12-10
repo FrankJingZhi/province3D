@@ -1,0 +1,98 @@
+[
+ {
+  "file": "data/photos/xx-guoliang_1.jpg",
+  "caption": "Guoliang tunnel road",
+  "author": "FANG Chen from Beijing, China",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guoliang_tunnel_road_2011-4-29_17-24-01_(5689275863).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Guoliang tunnel road 2011-4-29 17-24-01 (5689275863).jpg",
+  "date": "2011-04-29 1",
+  "width": 1040,
+  "height": 760,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Guoliang Tunnel (depth 0)",
+   "wikidataImage": true,
+   "usedOn": "维基百科条目主图",
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Guoliang",
+    "tunnel"
+   ],
+   "camera": "Canon PowerShot S90",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0567,
+    "flat": 0.0,
+    "entropy": 2.9,
+    "bright": 124.2
+   }
+  }
+ },
+ {
+  "file": "data/photos/xx-guoliang_2.jpg",
+  "caption": "绝壁长廊是郭亮人在绝壁上凿出的出山路",
+  "author": "山海风",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%BB%9D%E5%A3%81%E9%95%BF%E5%BB%8A%E6%98%AF%E9%83%AD%E4%BA%AE%E4%BA%BA%E5%9C%A8%E7%BB%9D%E5%A3%81%E4%B8%8A%E5%87%BF%E5%87%BA%E7%9A%84%E5%87%BA%E5%B1%B1%E8%B7%AF_-_panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "title": "绝壁长廊是郭亮人在绝壁上凿出的出山路 - panoramio.jpg",
+  "date": "Taken on 26 ",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Guoliang Tunnel (depth 0)",
+   "geoKm": 4.16,
+   "keywords": [
+    "Guoliang",
+    "tunnel"
+   ],
+   "scenic": true,
+   "camera": "SONY DSC-W80",
+   "ownLoc": true,
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0528,
+    "flat": 0.0,
+    "entropy": 3.19,
+    "bright": 136.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/xx-guoliang_3.jpg",
+  "caption": "郭亮村里",
+  "author": "山海风",
+  "license": "CC BY-SA 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%83%AD%E4%BA%AE%E6%9D%91%E9%87%8C_-_panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "title": "郭亮村里 - panoramio.jpg",
+  "date": "Taken on 27 ",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 4.84,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "郭亮村",
+    "Guoliang"
+   ],
+   "scenic": true,
+   "camera": "SONY DSC-W80",
+   "photoLikeness": 0.95,
+   "metrics": {
+    "edge": 0.0882,
+    "flat": 0.0,
+    "entropy": 3.18,
+    "bright": 87.8
+   }
+  }
+ }
+]

@@ -1,0 +1,95 @@
+[
+ {
+  "file": "data/photos/ny-neixiang_1.jpg",
+  "caption": "Qing-era county level government office (yam",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neixiang_Yamen_00.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Neixiang Yamen 00.jpg",
+  "date": "2010-11-21 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Neixiang County Yamen Museum (depth 0)",
+   "geoKm": 0.5,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Neixiang"
+   ],
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.9,
+   "metrics": {
+    "edge": 0.0499,
+    "flat": 0.111,
+    "entropy": 3.01,
+    "bright": 135.1
+   }
+  }
+ },
+ {
+  "file": "data/photos/ny-neixiang_2.jpg",
+  "caption": "Qing-era county level government office (yam",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neixiang_Yamen_08.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Neixiang Yamen 08.jpg",
+  "date": "2010-11-21 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Neixiang County Yamen Museum (depth 0)",
+   "geoKm": 0.55,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Neixiang"
+   ],
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.96,
+   "metrics": {
+    "edge": 0.0556,
+    "flat": 0.0,
+    "entropy": 3.31,
+    "bright": 128.7
+   }
+  }
+ },
+ {
+  "file": "data/photos/ny-neixiang_3.jpg",
+  "caption": "Qing-era county level government office (yam",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neixiang_Yamen_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "Neixiang Yamen 03.jpg",
+  "date": "2010-11-21 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Neixiang County Yamen Museum (depth 0)",
+   "geoKm": 0.55,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Neixiang"
+   ],
+   "camera": "Canon Canon EOS 500D",
+   "ownLoc": true,
+   "photoLikeness": 0.9,
+   "metrics": {
+    "edge": 0.0509,
+    "flat": 0.0,
+    "entropy": 2.15,
+    "bright": 125.6
+   }
+  }
+ }
+]

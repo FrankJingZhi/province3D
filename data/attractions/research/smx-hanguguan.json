@@ -1,0 +1,61 @@
+{
+ "id": "smx-hanguguan",
+ "name": "函谷关",
+ "en": "Hangu Pass",
+ "city": "三门峡市",
+ "county": "灵宝市",
+ "manifest": [
+  34.634,
+  111.165
+ ],
+ "entity": {
+  "qid": "Q848793",
+  "label": "Hangu Pass",
+  "itemLabel": "函谷关",
+  "lat": 34.63,
+  "lon": 110.92,
+  "cat": "Hangu Pass",
+  "img": "Hangu Pass.jpg",
+  "zh": "函谷关",
+  "en": "Hangu_Pass"
+ },
+ "entityDistKm": 22.42,
+ "wiki": {
+  "title": "函谷关",
+  "intro": "函谷关，是中国古代一个关隘。故址在豫西灵宝县旧城西南，因“路在谷中，深险如函，故以为名”。与雁门关、仙霞关、剑门关并称中国四大古关口。",
+  "lat": 34.720495,
+  "lon": 112.165864,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/3/3f/20260503_Site_of_Hangu_Pass_in_Xin%27an_07.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "函谷关",
+   "lat": 34.6129387,
+   "lon": 110.9096637,
+   "type": "place/town",
+   "name": "函谷关镇, 灵宝市, 三门峡市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/3157352047"
+  },
+  {
+   "q": "函谷关",
+   "lat": 34.7180654,
+   "lon": 112.1727901,
+   "type": "highway/bus_stop",
+   "name": "函谷关, 洛新大道, 汉关街道, 新安县, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/9559678100"
+  },
+  {
+   "q": "Hangu Pass China",
+   "lat": 34.7197317,
+   "lon": 112.1693233,
+   "type": "leisure/park",
+   "name": "汉函谷关遗址, 洛新大道, 汉关街道, 新安县, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1233229081"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q848793",
+ "coordSources": [
+  "wikidata:Q848793 (34.63000,110.92000)",
+  "zh.wikipedia:函谷关 (34.72049,112.16586)"
+ ]
+}

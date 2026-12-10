@@ -1,0 +1,61 @@
+{
+ "id": "ly-longmen",
+ "name": "龙门石窟",
+ "en": "Longmen Grottoes",
+ "city": "洛阳市",
+ "county": "洛龙区",
+ "manifest": [
+  34.5556,
+  112.4707
+ ],
+ "entity": {
+  "qid": "Q273834",
+  "label": "Longmen Grottoes",
+  "itemLabel": "龙门石窟",
+  "lat": 34.555555555,
+  "lon": 112.469722222,
+  "cat": "Longmen Grottoes",
+  "img": "Longmen Grottoes 3.jpg",
+  "zh": "龙门石窟",
+  "en": "Longmen_Grottoes"
+ },
+ "entityDistKm": 0.09,
+ "wiki": {
+  "title": "龙门石窟",
+  "intro": "龙门石窟位于中华人民共和国河南省洛阳市南郊12公里处的伊水两岸的龙门山和香山崖壁上，主要开凿于北魏至北宋的四百余年间，至今仍存有窟龛（或称壁龛）2100多个，造像10万余尊，碑刻题记3600余品，多在伊水西岸。数量之多位于中国各大石窟之首。其中“龙门二十品”是书法魏碑精华，唐代书法家褚遂良所书的“伊阙佛龛之碑”则是初唐楷书艺术的典范。\n龙门石窟是中国三大石刻艺术宝库之一，同时被誉为世界最伟大的古典艺术宝库之一，与甘肃敦煌莫高窟、山西大同云岗石窟等中国著名石窟列为世界文化遗产。",
+  "lat": 34.55444444,
+  "lon": 112.47111111,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/b/b4/27427-Luoyang_%2849067744628%29.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "龙门石窟",
+   "lat": 34.5571154,
+   "lon": 112.4707112,
+   "type": "historic/heritage",
+   "name": "龙门石窟, 龙门大桥, 河东社区, 龙门石窟街道, 洛龙区, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/422644818"
+  },
+  {
+   "q": "龙门石窟",
+   "lat": 34.5683735,
+   "lon": 112.4682794,
+   "type": "boundary/administrative",
+   "name": "龙门石窟街道, 洛龙区, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/relation/9974312"
+  },
+  {
+   "q": "Longmen Grottoes China",
+   "lat": 34.5571154,
+   "lon": 112.4707112,
+   "type": "historic/heritage",
+   "name": "龙门石窟, 龙门大桥, 河东社区, 龙门石窟街道, 洛龙区, 洛阳市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/422644818"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q273834",
+ "coordSources": [
+  "wikidata:Q273834 (34.55556,112.46972)",
+  "zh.wikipedia:龙门石窟 (34.55444,112.47111)"
+ ]
+}

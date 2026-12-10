@@ -1,0 +1,65 @@
+[
+ {
+  "file": "data/photos/kf-kaifengfu_1.jpg",
+  "caption": "开封府风光",
+  "author": "江上清风1961",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%BC%80%E5%B0%81%E5%BA%9C%E9%A3%8E%E5%85%89_-_panoramio.jpg",
+  "source": "Wikimedia Commons",
+  "title": "开封府风光 - panoramio.jpg",
+  "date": "Taken on 19 ",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Kaifeng Fu (depth 0)",
+   "geoKm": 0.88,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Kaifeng"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 6D",
+   "ownLoc": true,
+   "photoLikeness": 0.72,
+   "metrics": {
+    "edge": 0.0362,
+    "flat": 0.235,
+    "entropy": 2.63,
+    "bright": 157.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/kf-kaifengfu_2.jpg",
+  "caption": "Kaifeng Mayor's Mansion. 开封府",
+  "author": "kevinmcgill from Den Bosch, Netherlands",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaifeng_Mayor%27s_Mansion_-_September_2011_(6161727227).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Kaifeng Mayor's Mansion - September 2011 (6161727227).jpg",
+  "date": "2011-09-19 1",
+  "width": 760,
+  "height": 554,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Kaifeng Fu (depth 0)",
+   "geoKm": 0.78,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Kaifeng"
+   ],
+   "camera": "NIKON CORPORATION NIKON D700",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0641,
+    "flat": 0.066,
+    "entropy": 3.55,
+    "bright": 107.5
+   }
+  }
+ }
+]

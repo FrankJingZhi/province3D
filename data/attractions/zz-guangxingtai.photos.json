@@ -1,0 +1,63 @@
+[
+ {
+  "file": "data/photos/zz-guangxingtai_1.jpg",
+  "caption": "Dengfeng, Henan Province. Complete indexed p",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:1276_AD_Yuan_Dynasty_Gaocheng_Astronomical_Observatory,_Dengfeng,_China_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "1276 AD Yuan Dynasty Gaocheng Astronomical Observatory, Dengfeng, China 03.jpg",
+  "date": "2010-06-11 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.02,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Gaocheng",
+    "Observatory"
+   ],
+   "camera": "Canon Canon EOS 400D DIGITAL",
+   "ownLoc": true,
+   "photoLikeness": 0.83,
+   "metrics": {
+    "edge": 0.047,
+    "flat": 0.162,
+    "entropy": 2.51,
+    "bright": 121.2
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-guangxingtai_2.jpg",
+  "caption": "​登封观星台",
+  "author": "Siyuwj",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Observatory,_Dengfeng,_2015-09-24_05.jpg",
+  "source": "Wikimedia Commons",
+  "title": "The Observatory, Dengfeng, 2015-09-24 05.jpg",
+  "date": "2015-09-24 1",
+  "width": 760,
+  "height": 506,
+  "evidenceWeak": false,
+  "evidence": {
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Gaocheng",
+    "Observatory"
+   ],
+   "camera": "NIKON CORPORATION NIKON D700",
+   "ownLoc": true,
+   "photoLikeness": 0.87,
+   "metrics": {
+    "edge": 0.0422,
+    "flat": 0.001,
+    "entropy": 2.78,
+    "bright": 115.4
+   }
+  }
+ }
+]

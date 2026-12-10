@@ -1,0 +1,56 @@
+{
+ "id": "xx-baligou",
+ "name": "八里沟",
+ "en": "Baligou",
+ "city": "新乡市",
+ "county": "辉县市",
+ "manifest": [
+  35.597,
+  113.583
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "八里沟",
+   "lat": 30.517378,
+   "lon": 105.103093,
+   "type": "place/village",
+   "name": "八里沟, 遂宁市, 四川省, 中国",
+   "url": "https://www.openstreetmap.org/node/5151977386"
+  },
+  {
+   "q": "八里沟",
+   "lat": 32.9207718,
+   "lon": 117.286193,
+   "type": "waterway/river",
+   "name": "八里沟, 秦集镇, 禹会区, 蚌埠市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/way/232595855"
+  },
+  {
+   "q": "八里沟",
+   "lat": 32.9139404,
+   "lon": 117.2800888,
+   "type": "waterway/river",
+   "name": "八里沟, 长青乡, 禹会区, 蚌埠市, 安徽省, 中国",
+   "url": "https://www.openstreetmap.org/way/989050941"
+  },
+  {
+   "q": "Baligou China",
+   "lat": 30.517378,
+   "lon": 105.103093,
+   "type": "place/village",
+   "name": "八里沟, 遂宁市, 四川省, 中国",
+   "url": "https://www.openstreetmap.org/node/5151977386"
+  },
+  {
+   "q": "Baligou China",
+   "lat": 34.5723624,
+   "lon": 114.3215632,
+   "type": "place/hamlet",
+   "name": "八里沟, 乔寨村, 祥符区, 开封市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/7050499593"
+  }
+ ]
+}

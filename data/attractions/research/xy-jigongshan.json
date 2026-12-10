@@ -1,0 +1,85 @@
+{
+ "id": "xy-jigongshan",
+ "name": "鸡公山",
+ "en": "Jigong Mountain",
+ "city": "信阳市",
+ "county": "浉河区",
+ "manifest": [
+  31.812,
+  114.067
+ ],
+ "entity": {
+  "qid": "Q834052",
+  "label": "鸡公山",
+  "itemLabel": "鸡公山",
+  "lat": 31.822777777,
+  "lon": 114.114166666,
+  "cat": "Mount Jigong, Henan",
+  "img": "Jigongshan (Rooster Mountain) - 10323711716.jpg",
+  "zh": "鸡公山",
+  "en": "Mount_Jigong"
+ },
+ "entityDistKm": 4.61,
+ "wiki": {
+  "title": "鸡公山",
+  "intro": "鸡公山属大别山支脉，地处河南省、湖北省两省交界处。主峰“鸡公头”又名“报晓峰”，海拔814米；因酷似引颈高啼的雄鸡，得名“鸡公山”。鸡公山位于河南省信阳市南38公里，是国家级重点风景名胜区（1982）、国家级自然保护区（1988）、4A级景区，是华中地区著名的游览、避暑胜地。\n风景区总面积达287平方千米，景区内分北山、东沟、避暑山庄、报晓峰、防空洞、大深沟六大景区。1978年成为国务院首批对外开放景区，1982年列入首批国家重点风景名胜区，1988年被批准为国家级自然保护区。2008年、2009年两度入选“中国十大避暑名山”。",
+  "lat": 31.79944444,
+  "lon": 114.08333333,
+  "leadImage": ""
+ },
+ "osm": [
+  {
+   "q": "鸡公山",
+   "lat": 22.6189077,
+   "lon": 114.0796094,
+   "type": "natural/peak",
+   "name": "鸡公山, 深圳市, 广东省, 518129, 中国",
+   "url": "https://www.openstreetmap.org/node/11446018890"
+  },
+  {
+   "q": "鸡公山",
+   "lat": 22.5769873,
+   "lon": 113.9270818,
+   "type": "natural/peak",
+   "name": "鸡公山, 深圳市, 广东省, 518055, 中国",
+   "url": "https://www.openstreetmap.org/node/6353865786"
+  },
+  {
+   "q": "鸡公山",
+   "lat": 22.6001162,
+   "lon": 114.084718,
+   "type": "natural/peak",
+   "name": "鸡公山, 深圳市, 广东省, 518024, 中国",
+   "url": "https://www.openstreetmap.org/node/11513995997"
+  },
+  {
+   "q": "Jigong Mountain China",
+   "lat": 22.6178243,
+   "lon": 114.0749673,
+   "type": "bridge/yes",
+   "name": "鸡公山一号桥, 第五园社区, 坂田街道, 龙岗区, 深圳市, 广东省, 518100, 中国",
+   "url": "https://www.openstreetmap.org/way/248636471"
+  },
+  {
+   "q": "Jigong Mountain China",
+   "lat": 22.6207064,
+   "lon": 114.0780513,
+   "type": "bridge/yes",
+   "name": "鸡公山二号桥, 新围仔, 坂田街道, 龙岗区, 深圳市, 广东省, 518100, 中国",
+   "url": "https://www.openstreetmap.org/way/248635632"
+  },
+  {
+   "q": "Jigong Mountain China",
+   "lat": 22.6174375,
+   "lon": 114.0742739,
+   "type": "man_made/bridge",
+   "name": "鸡公山一号桥, 南坪快速, 第五园社区, 坂田街道, 龙岗区, 深圳市, 广东省, 518100, 中国",
+   "url": "https://www.openstreetmap.org/way/683489233"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q834052",
+ "coordSources": [
+  "wikidata:Q834052 (31.82278,114.11417)",
+  "zh.wikipedia:鸡公山 (31.79944,114.08333)"
+ ]
+}

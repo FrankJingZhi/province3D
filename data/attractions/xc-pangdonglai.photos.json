@@ -1,0 +1,85 @@
+[
+ {
+  "file": "data/photos/xc-pangdonglai_1.jpg",
+  "caption": "DL Angel City",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240703_DL_Angel_City.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20240703 DL Angel City.jpg",
+  "date": "2024-07-03 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 1.03,
+   "nameInMeta": "category",
+   "scenic": true,
+   "camera": "Apple iPhone 15 Pro Max",
+   "ownLoc": true,
+   "photoLikeness": 0.91,
+   "metrics": {
+    "edge": 0.0564,
+    "flat": 0.027,
+    "entropy": 2.59,
+    "bright": 170.3
+   }
+  }
+ },
+ {
+  "file": "data/photos/xc-pangdonglai_2.jpg",
+  "caption": "Route 18 \"Pangdonglai Special\"",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240427_%E8%B1%ABK09508D_at_Xuchangdong_Station.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20240427 豫K09508D at Xuchangdong Station.jpg",
+  "date": "2024-04-27 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 2.72,
+   "nameInMeta": "title/desc",
+   "camera": "Apple iPhone 15 Pro Max",
+   "ownLoc": true,
+   "photoLikeness": 0.92,
+   "metrics": {
+    "edge": 0.0706,
+    "flat": 0.082,
+    "entropy": 3.14,
+    "bright": 119.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/xc-pangdonglai_3.jpg",
+  "caption": "Painted with \"Pangdonglai Special\" livery.",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20240427_Yutong_ZK6116HGS_bus_at_Xuchangdong_Station.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20240427 Yutong ZK6116HGS bus at Xuchangdong Station.jpg",
+  "date": "2024-04-27 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 2.71,
+   "nameInMeta": "title/desc",
+   "subject": "people/objects",
+   "camera": "Apple iPhone 15 Pro Max",
+   "ownLoc": true,
+   "photoLikeness": 0.96,
+   "metrics": {
+    "edge": 0.0719,
+    "flat": 0.056,
+    "entropy": 3.82,
+    "bright": 125.4
+   }
+  }
+ }
+]

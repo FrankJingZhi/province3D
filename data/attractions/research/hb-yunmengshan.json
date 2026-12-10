@@ -1,0 +1,69 @@
+{
+ "id": "hb-yunmengshan",
+ "name": "云梦山",
+ "en": "Yunmeng Mountain",
+ "city": "鹤壁市",
+ "county": "淇县",
+ "manifest": [
+  35.653,
+  114.15
+ ],
+ "entity": {
+  "qid": "Q9384931",
+  "label": "Yunmeng Mountain",
+  "itemLabel": "云梦山 (河南)",
+  "lat": 35.614501,
+  "lon": 114.091966,
+  "cat": "Yunmeng Mountain, Henan",
+  "img": "",
+  "zh": "云梦山_(河南)",
+  "en": ""
+ },
+ "entityDistKm": 6.77,
+ "wiki": {
+  "title": "云梦山 (河南)",
+  "intro": "云梦山，又名青岩山，位于河南省鹤壁淇县城西十五公里的太行山东麓。有\"云梦仙境\"之称。明代《淇县志》记载：\"云梦山是鬼谷先生仙栖之处\"。传说鬼谷子隐居云梦山并在此教徒授艺，孙膑、庞涓、苏秦、张仪、毛遂、尉缭、茅蒙等皆出其门下。",
+  "lat": 35.614501,
+  "lon": 114.091966,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/0/01/%E5%8D%81%E9%87%8C%E6%96%AD%E5%B4%96_-_panoramio.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "云梦山",
+   "lat": 35.5949253,
+   "lon": 114.0702295,
+   "type": "natural/peak",
+   "name": "云梦山, 鹤壁市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/node/6612407192"
+  },
+  {
+   "q": "云梦山",
+   "lat": 40.5651385,
+   "lon": 116.704631,
+   "type": "natural/peak",
+   "name": "云蒙山, 北京市, 中国",
+   "url": "https://www.openstreetmap.org/node/7327887257"
+  },
+  {
+   "q": "云梦山",
+   "lat": 39.3973364,
+   "lon": 115.2301454,
+   "type": "natural/peak",
+   "name": "云蒙山, 保定市, 河北省, 中国",
+   "url": "https://www.openstreetmap.org/node/8414271384"
+  },
+  {
+   "q": "Yunmeng Mountain China",
+   "lat": 40.5328289,
+   "lon": 116.7976918,
+   "type": "leisure/nature_reserve",
+   "name": "云蒙山长城遗址公园, 石城镇, 密云区, 北京市, 中国",
+   "url": "https://www.openstreetmap.org/way/1220963218"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q9384931",
+ "coordSources": [
+  "wikidata:Q9384931 (35.61450,114.09197)",
+  "zh.wikipedia:云梦山 (河南) (35.61450,114.09197)"
+ ]
+}

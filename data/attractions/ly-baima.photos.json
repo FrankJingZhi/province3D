@@ -1,0 +1,104 @@
+[
+ {
+  "file": "data/photos/ly-baima_1.jpg",
+  "caption": "Buddhism entered China here in the first cen",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_05.jpg",
+  "source": "Wikimedia Commons",
+  "title": "2011-06 White Horse Temple 05.jpg",
+  "date": "2011-06-11 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "White Horse Temple (depth 0)",
+   "geoKm": 0.52,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "White",
+    "Horse",
+    "Temple"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 600D",
+   "ownLoc": true,
+   "photoLikeness": 0.97,
+   "metrics": {
+    "edge": 0.0911,
+    "flat": 0.0,
+    "entropy": 3.6,
+    "bright": 116.2
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-baima_2.jpg",
+  "caption": "Buddhism entered China here in the first cen",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_07.jpg",
+  "source": "Wikimedia Commons",
+  "title": "2011-06 White Horse Temple 07.jpg",
+  "date": "2011-06-11 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "White Horse Temple (depth 0)",
+   "geoKm": 0.52,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "White",
+    "Horse",
+    "Temple"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 600D",
+   "ownLoc": true,
+   "photoLikeness": 0.96,
+   "metrics": {
+    "edge": 0.0631,
+    "flat": 0.014,
+    "entropy": 3.57,
+    "bright": 88.3
+   }
+  }
+ },
+ {
+  "file": "data/photos/ly-baima_3.jpg",
+  "caption": "Luoyang, Henan Province, temple built where ",
+  "author": "Gary Todd",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011-06_White_Horse_Temple_06_-_Maitreya_Statue.jpg",
+  "source": "Wikimedia Commons",
+  "title": "2011-06 White Horse Temple 06 - Maitreya Statue.jpg",
+  "date": "2013-10-19 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "White Horse Temple (depth 0)",
+   "geoKm": 0.52,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "White",
+    "Horse",
+    "Temple"
+   ],
+   "scenic": true,
+   "camera": "Canon Canon EOS 600D",
+   "ownLoc": true,
+   "photoLikeness": 0.96,
+   "metrics": {
+    "edge": 0.0712,
+    "flat": 0.004,
+    "entropy": 3.38,
+    "bright": 98.0
+   }
+  }
+ }
+]

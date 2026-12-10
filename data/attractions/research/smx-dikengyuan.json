@@ -1,0 +1,24 @@
+{
+ "id": "smx-dikengyuan",
+ "name": "陕州地坑院",
+ "en": "Shanzhou Dikengyuan",
+ "city": "三门峡市",
+ "county": "陕州区",
+ "manifest": [
+  34.723,
+  111.198
+ ],
+ "entity": null,
+ "entityDistKm": null,
+ "wiki": null,
+ "osm": [
+  {
+   "q": "陕州地坑院",
+   "lat": 34.6903745,
+   "lon": 111.132796,
+   "type": "leisure/nature_reserve",
+   "name": "陕州地坑院景区, 陕州区, 三门峡市, 河南省, 中国",
+   "url": "https://www.openstreetmap.org/way/952999534"
+  }
+ ]
+}

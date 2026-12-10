@@ -1,0 +1,53 @@
+{
+ "id": "ny-wuhouci",
+ "name": "南阳武侯祠",
+ "en": "Wuhou Temple Nanyang",
+ "city": "南阳市",
+ "county": "卧龙区",
+ "manifest": [
+  32.976,
+  112.497
+ ],
+ "entity": {
+  "qid": "Q1929127",
+  "label": "卧龙岗",
+  "itemLabel": "卧龙岗",
+  "lat": 32.9783,
+  "lon": 112.508,
+  "cat": "Wolong Gang",
+  "img": "WuHou 1.jpg",
+  "zh": "卧龙岗",
+  "en": "Wolong_Gang"
+ },
+ "entityDistKm": 1.06,
+ "wiki": {
+  "title": "卧龙岗",
+  "intro": "卧龙岗，古称卧龙冈，位于中国河南省南阳市卧龙区卧龙岗街道，因古代该地岗弯起伏、曲折回旋、势若卧龙而得名。\n岗上目前有建于元代至清代的武侯祠以及近现代中国第一座的汉画像石陈列馆南阳汉画馆。\n卧龙岗可能是诸葛亮早年尚未出山辅佐刘备时的躬耕处，但目前存在争议。\n当代，在文化带动经济的背景下，以“智谋天下、传奇卧龙”为核心理念的卧龙岗文化旅游产业集聚区的建设被南阳市政府提上议事日程。",
+  "lat": 32.97845,
+  "lon": 112.50828333,
+  "leadImage": "https://upload.wikimedia.org/wikipedia/commons/d/d8/20251004_Wolong_Gang_01.jpg?utm_source=zh.wikipedia.org&utm_campaign=api&utm_content=original"
+ },
+ "osm": [
+  {
+   "q": "南阳武侯祠",
+   "lat": 25.1228361,
+   "lon": 99.151287,
+   "type": "amenity/place_of_worship",
+   "name": "武侯祠, 正阳北路, 永昌街道, 隆阳区, 保山市, 云南省, 中国",
+   "url": "https://www.openstreetmap.org/way/1452602564"
+  },
+  {
+   "q": "南阳武侯祠",
+   "lat": 26.9149879,
+   "lon": 112.6120742,
+   "type": "building/yes",
+   "name": "武侯祠, 伏波巷, 五一街道, 石鼓区, 衡阳市, 湖南省, 421001, 中国",
+   "url": "https://www.openstreetmap.org/way/1179906513"
+  }
+ ],
+ "wikidataUrl": "https://www.wikidata.org/wiki/Q1929127",
+ "coordSources": [
+  "wikidata:Q1929127 (32.97830,112.50800)",
+  "zh.wikipedia:卧龙岗 (32.97845,112.50828)"
+ ]
+}

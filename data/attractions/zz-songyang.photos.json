@@ -1,0 +1,64 @@
+[
+ {
+  "file": "data/photos/zz-songyang_1.jpg",
+  "caption": "Songyang College | 嵩陽書院",
+  "author": "tak.wing",
+  "license": "CC BY-SA 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Songyang_College_%E5%B5%A9%E9%99%BD%E6%9B%B8%E9%99%A2_(5066730174).jpg",
+  "source": "Wikimedia Commons",
+  "title": "Songyang College 嵩陽書院 (5066730174).jpg",
+  "date": "2010-06-25 1",
+  "width": 1040,
+  "height": 780,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Songyang Academy (depth 0)",
+   "geoKm": 2.6,
+   "nameInMeta": "category",
+   "keywords": [
+    "Songyang",
+    "Academy"
+   ],
+   "camera": "PENTAX Corporation PENTAX Optio M40",
+   "photoLikeness": 0.93,
+   "metrics": {
+    "edge": 0.0578,
+    "flat": 0.018,
+    "entropy": 2.93,
+    "bright": 98.8
+   }
+  }
+ },
+ {
+  "file": "data/photos/zz-songyang_2.jpg",
+  "caption": "Songyang Academy, Dengfeng",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250629_Songyang_Academy_03.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20250629 Songyang Academy 03.jpg",
+  "date": "2025-06-29 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "category": "Songyang Academy (depth 0)",
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Songyang",
+    "Academy"
+   ],
+   "camera": "Canon Canon EOS R8",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0778,
+    "flat": 0.001,
+    "entropy": 2.97,
+    "bright": 91.9
+   }
+  }
+ }
+]

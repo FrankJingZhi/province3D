@@ -1,0 +1,30 @@
+[
+ {
+  "file": "data/photos/ny-danjiang_1.jpg",
+  "caption": "The starting point of the Central Route of t",
+  "author": "Nsbdgc",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:South%E2%80%93North_Water_Transfer_Project_Central_route_starting_point_taocha.jpg",
+  "source": "Wikimedia Commons",
+  "title": "South–North Water Transfer Project Central route starting point taocha.jpg",
+  "date": "2015-08-30",
+  "width": 500,
+  "height": 182,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 1.17,
+   "nameInMeta": "title/desc",
+   "keywords": [
+    "Danjiangkou"
+   ],
+   "photoLikeness": 0.99,
+   "metrics": {
+    "edge": 0.0701,
+    "flat": 0.027,
+    "entropy": 4.18,
+    "bright": 143.1
+   }
+  }
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "file": "data/photos/hb-xunxian_1.jpg",
+  "caption": "Eyun Building",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241201_Eyun_Building.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20241201 Eyun Building.jpg",
+  "date": "2024-12-01 1",
+  "width": 1040,
+  "height": 693,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 1.07,
+   "keywords": [
+    "Xunxian"
+   ],
+   "scenic": true,
+   "camera": "Apple iPhone 15 Pro Max",
+   "ownLoc": true,
+   "photoLikeness": 0.91,
+   "metrics": {
+    "edge": 0.0616,
+    "flat": 0.091,
+    "entropy": 3.16,
+    "bright": 159.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/hb-xunxian_2.jpg",
+  "caption": "West Street, Xun County",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241201_West_Street,_Xun_County.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20241201 West Street, Xun County.jpg",
+  "date": "2024-12-01 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 1.06,
+   "keywords": [
+    "Xunxian"
+   ],
+   "camera": "Apple iPhone 15 Pro Max",
+   "ownLoc": true,
+   "photoLikeness": 0.94,
+   "metrics": {
+    "edge": 0.0758,
+    "flat": 0.111,
+    "entropy": 3.8,
+    "bright": 133.4
+   }
+  }
+ },
+ {
+  "file": "data/photos/hb-xunxian_3.jpg",
+  "caption": "East Street, Xun County",
+  "author": "Windmemories",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241201_East_Street,_Xun_County.jpg",
+  "source": "Wikimedia Commons",
+  "title": "20241201 East Street, Xun County.jpg",
+  "date": "2024-12-01 1",
+  "width": 760,
+  "height": 507,
+  "evidenceWeak": false,
+  "evidence": {
+   "geoKm": 0.77,
+   "keywords": [
+    "Xunxian"
+   ],
+   "camera": "Apple iPhone 15 Pro Max",
+   "ownLoc": true,
+   "photoLikeness": 0.89,
+   "metrics": {
+    "edge": 0.0808,
+    "flat": 0.191,
+    "entropy": 3.58,
+    "bright": 154.5
+   }
+  }
+ }
+]
